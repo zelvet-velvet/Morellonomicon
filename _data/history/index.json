@@ -30,5 +30,15 @@
    "saved": "2026-11-26",
    "source": "our crawl 16.23 (2026-11-23)"
   }
+ },
+ "16.24": {
+  "augment-tiers": {
+   "saved": "2026-12-10",
+   "source": "resg.top 16.24 (2026-12-10)"
+  },
+  "item-builds": {
+   "saved": "2026-12-10",
+   "source": "resg.top 16.24 (2026-12-10)"
+  }
  }
 }
