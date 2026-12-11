@@ -4,8 +4,8 @@
 
 ## Start here
 - Shared rules: `Start/LLM Guide.md` (read it before editing notes, scripts or the plugin).
-- **Work log**: the private Folio vault `../morellonomicon-folio` (GitHub `zelvet-velvet/morellonomicon-folio`) holds progress (`LLM/DEV_STATUS.md`, read only the part you need), decisions (`Notes/`), the test queue, the Dev Log history, the finished-work archive and the Vellum screens (`Spec/Screens.md`). Its own `AGENTS.md` and `LLM/LLM_GUIDE.md` give its rules; never write work-log notes into this public repo.
-- Commands are typed as `/cmd-*` (slash completion lists them). The `mn-*` skills are committed here in `.claude/skills/<name>/SKILL.md`; the work-log skills (`cmd-*`, `git-workflow`, `test-queue`) are symlinks from the folio, listed in `.git/info/exclude` (`python3 ../morellonomicon-folio/Tools/setup/folio.py link` makes them). Claude Code loads skills by itself; any other agent opens the file when the task matches the table below. A cloud session has only the `mn-*` skills (no folio there): it records nothing in the work log and says so.
+- **Work log**: the private Folio vault `../../projs-folio/morellonomicon-folio` (GitHub `zelvet-velvet/morellonomicon-folio`) holds progress (`LLM/DEV_STATUS.md`, read only the part you need), decisions (`Notes/`), the test queue, the Dev Log history, the finished-work archive and the Vellum screens (`Spec/Screens.md`). Its own `AGENTS.md` and `LLM/LLM_GUIDE.md` give its rules; never write work-log notes into this public repo.
+- Commands are typed as `/cmd-*` (slash completion lists them). The `mn-*` skills are committed here in `.claude/skills/<name>/SKILL.md`; the work-log skills (`cmd-*`, `git-workflow`, `test-queue`) are symlinks from the folio, listed in `.git/info/exclude` (`python3 ../../projs-folio/morellonomicon-folio/Tools/setup/folio.py link` makes them). Claude Code loads skills by itself; any other agent opens the file when the task matches the table below. A cloud session has only the `mn-*` skills (no folio there): it records nothing in the work log and says so.
 - Read a note right before editing it: Zaviel edits in Obsidian at the same time and may have rolled something back; never put it back.
 - Before any UI work: read the core `Dev Tools/Design Rules/Design Rules.md`, then the topic notes its index lists for what you build, then that page's block in `Dev Tools/Layouts.md` and its source file. Layout options (mock pages) are Vellum screens in the folio's `Spec/Screens/`, the Layouts note keeps the blocks the plugin reads (skill `mn-layouts`).
 - At the start of a session run `python3 -I tools/reason/reasoning_todo.py --hook` (Claude Code does it through `.claude/settings.json`); if it prints a line, tell Zaviel and offer the `mn-reasoning` skill.
@@ -27,7 +27,7 @@
 | (scripts, `_data/`, new patch) | `mn-data` | What each fetch script does, sources, Riot key |
 | (reasoning todo after a patch, augment rules, trick candidates) | `mn-reasoning` | New / changed augment rules, games-beat-reasoning pairs as 待驗證 tip cards for Zaviel |
 
-Work log made with [Folio](https://github.com/zelvet-velvet/folio) @ `557e13b` (`/cmd-new-vault`, features core, archive, screens, test-queue); the template clone is `../folio`, and `/cmd-features` in the folio pulls later improvements. Until 2026-11-18 the log lived in this repo (`Review/Dev Status.md`, `Review/Log/`): see git history.
+Work log made with [Folio](https://github.com/zelvet-velvet/folio) @ `557e13b` (`/cmd-new-vault`, features core, archive, screens, test-queue); the template clone is `../../folio`, and `/cmd-features` in the folio pulls later improvements. Until 2026-11-18 the log lived in this repo (`Review/Dev Status.md`, `Review/Log/`): see git history.
 
 ## Repo regulation
 Solo project, owner **Zaviel** (GitHub `zelvet-velvet`); no branches or pull requests.

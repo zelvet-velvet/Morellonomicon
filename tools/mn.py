@@ -8,7 +8,7 @@
     python3 -I tools/mn.py report              # the dashboard: .cache/reports/status.html, opened in the browser (PC only)
     python3 -I tools/mn.py report --no-open    # write it only
     python3 -I tools/mn.py tiers               # champion and augment tiers with games and win rates: .cache/reports/tiers.html
-    python3 -I tools/mn.py tiers --folio       # also a copy in the private folio, ../morellonomicon-folio/Reports/tiers.html
+    python3 -I tools/mn.py tiers --folio       # also a copy in the private folio, ../../projs-folio/morellonomicon-folio/Reports/tiers.html
 
 update_patch.py runs `snapshot` after the tiers and builds are rebuilt. Standard library only; see tools/datalib.py.
 """
@@ -259,7 +259,7 @@ def cmd_tiers(args):
     print(f"-> {out}  ({len(out_champs)} champions, {len(out_augs)} augments, {source})")
     if args.folio:   # a copy in the private folio (Reports/), which Zaviel asked for to view it away from this PC
         import shutil
-        dest = dl.ROOT.parent / "morellonomicon-folio" / "Reports" / "tiers.html"
+        dest = dl.ROOT.parent.parent / "projs-folio" / "morellonomicon-folio" / "Reports" / "tiers.html"
         if not dest.parent.parent.exists():
             sys.exit(f"no folio at {dest.parent.parent}")
         dest.parent.mkdir(exist_ok=True)
