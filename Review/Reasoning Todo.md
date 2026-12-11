@@ -25,7 +25,7 @@ None.
 
 Much stronger on this champion than anywhere else, and no rule says why. Gap is the win rate over the augment's result on every champion.
 
-None.
+- 杰西 · [[一片歌手]]: +3.6 in 13864 games
 
 ## Trick candidates: items
 

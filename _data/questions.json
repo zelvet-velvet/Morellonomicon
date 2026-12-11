@@ -1,12 +1,252 @@
 {
  "augments": {
   "patch": "16.24",
-  "strong": [],
-  "weak": []
+  "strong": [
+   {
+    "augment": 2100,
+    "name": "疾速追擊",
+    "rarity": "金",
+    "champion": "MissFortune",
+    "champion_name": "好運姐",
+    "style": "物攻射手",
+    "gap": 0.044,
+    "games": 4648
+   },
+   {
+    "augment": 2100,
+    "name": "疾速追擊",
+    "rarity": "金",
+    "champion": "MissFortune",
+    "champion_name": "好運姐",
+    "style": "法術 E",
+    "gap": 0.044,
+    "games": 4648
+   },
+   {
+    "augment": 3060,
+    "name": "一片歌手",
+    "rarity": "金",
+    "champion": "Jayce",
+    "champion_name": "杰西",
+    "style": "",
+    "gap": 0.036,
+    "games": 13864
+   }
+  ],
+  "weak": [
+   {
+    "augment": 3265,
+    "name": "全面強化",
+    "rarity": "銀",
+    "champion": "TahmKench",
+    "champion_name": "貪啃奇",
+    "style": "",
+    "gap": -0.067,
+    "games": 3912
+   },
+   {
+    "augment": 3263,
+    "name": "亦加堅定",
+    "rarity": "金",
+    "champion": "TahmKench",
+    "champion_name": "貪啃奇",
+    "style": "",
+    "gap": -0.059,
+    "games": 5869
+   },
+   {
+    "augment": 1328,
+    "name": "暴擊節奏",
+    "rarity": "金",
+    "champion": "Senna",
+    "champion_name": "姍娜",
+    "style": "",
+    "gap": -0.057,
+    "games": 3282
+   },
+   {
+    "augment": 3264,
+    "name": "祕術衛士",
+    "rarity": "銀",
+    "champion": "TahmKench",
+    "champion_name": "貪啃奇",
+    "style": "",
+    "gap": -0.056,
+    "games": 3124
+   },
+   {
+    "augment": 3049,
+    "name": "裝甲衝擊",
+    "rarity": "金",
+    "champion": "TahmKench",
+    "champion_name": "貪啃奇",
+    "style": "",
+    "gap": -0.056,
+    "games": 5400
+   },
+   {
+    "augment": 1225,
+    "name": "雙刀流",
+    "rarity": "稜鏡",
+    "champion": "Lucian",
+    "champion_name": "路西恩",
+    "style": "",
+    "gap": -0.052,
+    "games": 3017
+   },
+   {
+    "augment": 1373,
+    "name": "縮小引擎",
+    "rarity": "金",
+    "champion": "Karthus",
+    "champion_name": "卡爾瑟斯",
+    "style": "",
+    "gap": -0.05,
+    "games": 11975
+   },
+   {
+    "augment": 3123,
+    "name": "寶石手鍊",
+    "rarity": "金",
+    "champion": "Yasuo",
+    "champion_name": "犽宿",
+    "style": "",
+    "gap": -0.048,
+    "games": 5485
+   },
+   {
+    "augment": 1225,
+    "name": "雙刀流",
+    "rarity": "稜鏡",
+    "champion": "Yasuo",
+    "champion_name": "犽宿",
+    "style": "",
+    "gap": -0.045,
+    "games": 4541
+   },
+   {
+    "augment": 1029,
+    "name": "幻影武器",
+    "rarity": "金",
+    "champion": "Sylas",
+    "champion_name": "賽勒斯",
+    "style": "",
+    "gap": -0.041,
+    "games": 3416
+   },
+   {
+    "augment": 2132,
+    "name": "術士果汁盒",
+    "rarity": "金",
+    "champion": "Katarina",
+    "champion_name": "卡特蓮娜",
+    "style": "",
+    "gap": -0.041,
+    "games": 3617
+   },
+   {
+    "augment": 1007,
+    "name": "蠻力重擊",
+    "rarity": "銀",
+    "champion": "Shaco",
+    "champion_name": "薩科",
+    "style": "物攻刺客",
+    "gap": -0.041,
+    "games": 3650
+   },
+   {
+    "augment": 2132,
+    "name": "術士果汁盒",
+    "rarity": "金",
+    "champion": "Swain",
+    "champion_name": "斯溫",
+    "style": "",
+    "gap": -0.034,
+    "games": 5996
+   },
+   {
+    "augment": 1029,
+    "name": "幻影武器",
+    "rarity": "金",
+    "champion": "Ezreal",
+    "champion_name": "伊澤瑞爾",
+    "style": "",
+    "gap": -0.033,
+    "games": 5356
+   },
+   {
+    "augment": 1077,
+    "name": "靈魂虹吸",
+    "rarity": "金",
+    "champion": "Senna",
+    "champion_name": "姍娜",
+    "style": "",
+    "gap": -0.032,
+    "games": 4011
+   },
+   {
+    "augment": 1225,
+    "name": "雙刀流",
+    "rarity": "稜鏡",
+    "champion": "Yone",
+    "champion_name": "犽凝",
+    "style": "",
+    "gap": -0.031,
+    "games": 4569
+   },
+   {
+    "augment": 3078,
+    "name": "轟鳴低音",
+    "rarity": "金",
+    "champion": "Shaco",
+    "champion_name": "薩科",
+    "style": "物攻刺客",
+    "gap": -0.015,
+    "games": 5962
+   },
+   {
+    "augment": 3078,
+    "name": "轟鳴低音",
+    "rarity": "金",
+    "champion": "Shaco",
+    "champion_name": "薩科",
+    "style": "法術 W、R",
+    "gap": -0.015,
+    "games": 5962
+   },
+   {
+    "augment": 3078,
+    "name": "轟鳴低音",
+    "rarity": "金",
+    "champion": "Jayce",
+    "champion_name": "杰西",
+    "style": "",
+    "gap": -0.013,
+    "games": 3987
+   },
+   {
+    "augment": 1134,
+    "name": "拔劍吧",
+    "rarity": "稜鏡",
+    "champion": "Jhin",
+    "champion_name": "燼",
+    "style": "",
+    "gap": 0.036,
+    "games": 5397
+   }
+  ]
  },
  "items": {
   "patch": "16.24",
-  "popular": [],
+  "popular": [
+   {
+    "champion_name": "睿娜妲．格萊斯克",
+    "item": "惡意",
+    "pick": 0.613,
+    "gap": -0.004,
+    "games": 9279
+   }
+  ],
   "strong": []
  }
 }
