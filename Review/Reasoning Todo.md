@@ -25,18 +25,19 @@ None.
 
 Much stronger on this champion than anywhere else, and no rule says why. Gap is the win rate over the augment's result on every champion.
 
-- 厄薩斯 · [[牙仙]]: +5.4 in 19395 games
-- 藍寶 · [[自始至終]]: +4.8 in 12655 games
-- 姬亞娜 · [[一片歌手]]: +3.4 in 29612 games
-- 杰西 · [[一片歌手]]: +3.2 in 88474 games
-- 辛吉德 · [[灼熱黎明]]: +3.2 in 3902 games
+- 沃維克 · [[牙仙]]: +5.5 in 3513 games
+- 厄薩斯 · [[牙仙]]: +5.3 in 23819 games
+- 辛吉德 · [[灼熱黎明]]: +3.6 in 4716 games
+- 姬亞娜 · [[一片歌手]]: +3.3 in 36458 games
+- 杰西 · [[一片歌手]]: +3.2 in 108612 games
+- 塔莉雅 · [[一片歌手]]: +2.5 in 19457 games
 
 ## Trick candidates: items
 
 Built often or winning, and no play style explains it.
 
 - 凱特琳 · [[死亡之舞]]: built in 4% of games, +10.2
-- 崔絲塔娜 · [[死亡之舞]]: built in 3% of games, +8.9
-- 汎 · [[凱尼克欺瞞者]]: built in 3% of games, +4.0
-- 艾希 · [[納什之牙]]: built in 5% of games, +3.7
+- 崔絲塔娜 · [[死亡之舞]]: built in 3% of games, +8.5
+- 汎 · [[凱尼克欺瞞者]]: built in 3% of games, +4.1
+- 艾希 · [[納什之牙]]: built in 5% of games, +3.6
 - 克黎思妲 · [[千變萬化之賈克修]]: built in 26% of games, +2.6

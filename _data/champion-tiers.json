@@ -1,5 +1,5 @@
 {
- "source": "resg.top 16.24 (2026-12-15)",
+ "source": "resg.top 16.24 (2026-12-16)",
  "patch": "16.24",
  "champions": {
   "Alistar": "T2",
@@ -118,7 +118,7 @@
   "Nasus": "T2",
   "Sona": "T1",
   "Soraka": "T2",
-  "Viktor": "T2",
+  "Viktor": "T1",
   "Viego": "T1",
   "Veigar": "T2",
   "AurelionSol": "T2",
