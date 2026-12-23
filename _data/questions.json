@@ -9,8 +9,38 @@
     "champion": "Gangplank",
     "champion_name": "剛普朗克",
     "style": "",
-    "gap": 0.099,
-    "games": 9121
+    "gap": 0.105,
+    "games": 18431
+   },
+   {
+    "augment": 2107,
+    "name": "陰魂不散",
+    "rarity": "稜鏡",
+    "champion": "Urgot",
+    "champion_name": "烏爾加特",
+    "style": "",
+    "gap": 0.077,
+    "games": 3128
+   },
+   {
+    "augment": 1310,
+    "name": "小丑學院",
+    "rarity": "稜鏡",
+    "champion": "Twitch",
+    "champion_name": "圖奇",
+    "style": "",
+    "gap": 0.054,
+    "games": 18918
+   },
+   {
+    "augment": 1310,
+    "name": "小丑學院",
+    "rarity": "稜鏡",
+    "champion": "Quinn",
+    "champion_name": "葵恩",
+    "style": "",
+    "gap": 0.053,
+    "games": 7267
    },
    {
     "augment": 2083,
@@ -19,8 +49,8 @@
     "champion": "Warwick",
     "champion_name": "沃維克",
     "style": "",
-    "gap": 0.055,
-    "games": 3513
+    "gap": 0.053,
+    "games": 7377
    },
    {
     "augment": 2083,
@@ -29,8 +59,8 @@
     "champion": "Aatrox",
     "champion_name": "厄薩斯",
     "style": "",
-    "gap": 0.053,
-    "games": 23819
+    "gap": 0.049,
+    "games": 48385
    },
    {
     "augment": 1001,
@@ -39,8 +69,8 @@
     "champion": "Urgot",
     "champion_name": "烏爾加特",
     "style": "",
-    "gap": 0.047,
-    "games": 9284
+    "gap": 0.046,
+    "games": 19247
    },
    {
     "augment": 2100,
@@ -49,8 +79,8 @@
     "champion": "Shaco",
     "champion_name": "薩科",
     "style": "物攻刺客",
-    "gap": 0.037,
-    "games": 19832
+    "gap": 0.039,
+    "games": 40469
    },
    {
     "augment": 2100,
@@ -59,18 +89,18 @@
     "champion": "Shaco",
     "champion_name": "薩科",
     "style": "法術 W、R",
-    "gap": 0.037,
-    "games": 19832
+    "gap": 0.039,
+    "games": 40469
    },
    {
-    "augment": 1072,
-    "name": "灼熱黎明",
+    "augment": 3132,
+    "name": "沉重王冠",
     "rarity": "金",
-    "champion": "Singed",
-    "champion_name": "辛吉德",
+    "champion": "JarvanIV",
+    "champion_name": "嘉文四世",
     "style": "",
-    "gap": 0.036,
-    "games": 4716
+    "gap": 0.038,
+    "games": 15437
    },
    {
     "augment": 3060,
@@ -79,8 +109,8 @@
     "champion": "Qiyana",
     "champion_name": "姬亞娜",
     "style": "",
-    "gap": 0.033,
-    "games": 36458
+    "gap": 0.034,
+    "games": 75236
    },
    {
     "augment": 3060,
@@ -89,8 +119,8 @@
     "champion": "Jayce",
     "champion_name": "杰西",
     "style": "",
-    "gap": 0.032,
-    "games": 108612
+    "gap": 0.031,
+    "games": 228774
    },
    {
     "augment": 2100,
@@ -99,8 +129,8 @@
     "champion": "MissFortune",
     "champion_name": "好運姐",
     "style": "物攻射手",
-    "gap": 0.031,
-    "games": 35233
+    "gap": 0.03,
+    "games": 71121
    },
    {
     "augment": 2100,
@@ -109,21 +139,101 @@
     "champion": "MissFortune",
     "champion_name": "好運姐",
     "style": "法術 E",
-    "gap": 0.031,
-    "games": 35233
+    "gap": 0.03,
+    "games": 71121
    },
    {
-    "augment": 3060,
-    "name": "一片歌手",
-    "rarity": "金",
-    "champion": "Taliyah",
-    "champion_name": "塔莉雅",
+    "augment": 1349,
+    "name": "大絕覺醒",
+    "rarity": "稜鏡",
+    "champion": "Rell",
+    "champion_name": "銳兒",
     "style": "",
-    "gap": 0.025,
-    "games": 19457
+    "gap": 0.027,
+    "games": 6600
+   },
+   {
+    "augment": 1150,
+    "name": "土司和果醬",
+    "rarity": "金",
+    "champion": "Galio",
+    "champion_name": "加里歐",
+    "style": "",
+    "gap": 0.02,
+    "games": 15496
    }
   ],
   "weak": [
+   {
+    "augment": 3016,
+    "name": "三度傷害",
+    "rarity": "稜鏡",
+    "champion": "TwistedFate",
+    "champion_name": "逆命",
+    "style": "物攻暴擊",
+    "gap": -0.123,
+    "games": 3514
+   },
+   {
+    "augment": 2010,
+    "name": "雙重命中",
+    "rarity": "稜鏡",
+    "champion": "TwistedFate",
+    "champion_name": "逆命",
+    "style": "物攻暴擊",
+    "gap": -0.11,
+    "games": 4249
+   },
+   {
+    "augment": 3159,
+    "name": "崛起",
+    "rarity": "稜鏡",
+    "champion": "Irelia",
+    "champion_name": "伊瑞莉雅",
+    "style": "",
+    "gap": -0.109,
+    "games": 4475
+   },
+   {
+    "augment": 1030,
+    "name": "靈光一閃",
+    "rarity": "稜鏡",
+    "champion": "Katarina",
+    "champion_name": "卡特蓮娜",
+    "style": "",
+    "gap": -0.108,
+    "games": 3447
+   },
+   {
+    "augment": 3016,
+    "name": "三度傷害",
+    "rarity": "稜鏡",
+    "champion": "Graves",
+    "champion_name": "葛雷夫",
+    "style": "",
+    "gap": -0.107,
+    "games": 3206
+   },
+   {
+    "augment": 1328,
+    "name": "暴擊節奏",
+    "rarity": "金",
+    "champion": "TwistedFate",
+    "champion_name": "逆命",
+    "style": "物攻暴擊",
+    "gap": -0.105,
+    "games": 4422
+   },
+   {
+    "augment": 1081,
+    "name": "輕舞飛揚",
+    "rarity": "稜鏡",
+    "champion": "TwistedFate",
+    "champion_name": "逆命",
+    "style": "物攻暴擊",
+    "gap": -0.105,
+    "games": 5668
+   },
    {
     "augment": 1225,
     "name": "雙刀流",
@@ -131,18 +241,38 @@
     "champion": "TwistedFate",
     "champion_name": "逆命",
     "style": "物攻暴擊",
-    "gap": -0.11,
-    "games": 4298
+    "gap": -0.104,
+    "games": 8659
    },
    {
-    "augment": 1113,
-    "name": "老練狙擊手",
+    "augment": 2103,
+    "name": "超遠射擊",
     "rarity": "金",
     "champion": "Ryze",
     "champion_name": "雷茲",
     "style": "",
     "gap": -0.103,
-    "games": 4353
+    "games": 3390
+   },
+   {
+    "augment": 1088,
+    "name": "終極革新",
+    "rarity": "稜鏡",
+    "champion": "Yasuo",
+    "champion_name": "犽宿",
+    "style": "",
+    "gap": -0.101,
+    "games": 4845
+   },
+   {
+    "augment": 1079,
+    "name": "戰爭交響曲",
+    "rarity": "稜鏡",
+    "champion": "TwistedFate",
+    "champion_name": "逆命",
+    "style": "物攻暴擊",
+    "gap": -0.101,
+    "games": 4188
    },
    {
     "augment": 1413,
@@ -151,38 +281,28 @@
     "champion": "TahmKench",
     "champion_name": "貪啃奇",
     "style": "",
-    "gap": -0.102,
-    "games": 3272
+    "gap": -0.098,
+    "games": 6610
    },
    {
-    "augment": 1205,
-    "name": "靈活轉換",
-    "rarity": "銀",
-    "champion": "Katarina",
-    "champion_name": "卡特蓮娜",
-    "style": "",
-    "gap": -0.093,
-    "games": 7288
-   },
-   {
-    "augment": 1036,
-    "name": "煽風點火",
-    "rarity": "金",
+    "augment": 3016,
+    "name": "三度傷害",
+    "rarity": "稜鏡",
     "champion": "Corki",
     "champion_name": "庫奇",
     "style": "",
-    "gap": -0.091,
-    "games": 4767
+    "gap": -0.094,
+    "games": 6315
    },
    {
-    "augment": 1001,
-    "name": "泰坦的決意",
-    "rarity": "稜鏡",
-    "champion": "MasterYi",
-    "champion_name": "易大師",
+    "augment": 1113,
+    "name": "老練狙擊手",
+    "rarity": "金",
+    "champion": "Ryze",
+    "champion_name": "雷茲",
     "style": "",
-    "gap": -0.09,
-    "games": 6256
+    "gap": -0.094,
+    "games": 8586
    },
    {
     "augment": 1113,
@@ -191,28 +311,28 @@
     "champion": "Corki",
     "champion_name": "庫奇",
     "style": "",
-    "gap": -0.087,
-    "games": 3267
+    "gap": -0.089,
+    "games": 6367
    },
    {
     "augment": 3016,
     "name": "三度傷害",
     "rarity": "稜鏡",
-    "champion": "Corki",
-    "champion_name": "庫奇",
+    "champion": "Draven",
+    "champion_name": "達瑞文",
     "style": "",
-    "gap": -0.087,
-    "games": 3248
+    "gap": -0.089,
+    "games": 5459
    },
    {
-    "augment": 1074,
-    "name": "縮小光線",
-    "rarity": "金",
-    "champion": "Lucian",
-    "champion_name": "路西恩",
-    "style": "",
-    "gap": -0.085,
-    "games": 9126
+    "augment": 1134,
+    "name": "拔劍吧",
+    "rarity": "稜鏡",
+    "champion": "TwistedFate",
+    "champion_name": "逆命",
+    "style": "物攻暴擊",
+    "gap": -0.087,
+    "games": 3781
    },
    {
     "augment": 2010,
@@ -221,18 +341,28 @@
     "champion": "Shaco",
     "champion_name": "薩科",
     "style": "物攻刺客",
-    "gap": -0.084,
-    "games": 5861
+    "gap": -0.087,
+    "games": 11586
    },
    {
-    "augment": 1087,
-    "name": "颱風",
-    "rarity": "銀",
-    "champion": "TwistedFate",
-    "champion_name": "逆命",
-    "style": "物攻暴擊",
-    "gap": -0.084,
-    "games": 3363
+    "augment": 1001,
+    "name": "泰坦的決意",
+    "rarity": "稜鏡",
+    "champion": "MasterYi",
+    "champion_name": "易大師",
+    "style": "",
+    "gap": -0.087,
+    "games": 12459
+   },
+   {
+    "augment": 1211,
+    "name": "殺戮時間",
+    "rarity": "金",
+    "champion": "Yasuo",
+    "champion_name": "犽宿",
+    "style": "",
+    "gap": -0.087,
+    "games": 6201
    },
    {
     "augment": 3016,
@@ -241,8 +371,48 @@
     "champion": "Lucian",
     "champion_name": "路西恩",
     "style": "",
-    "gap": -0.083,
-    "games": 7446
+    "gap": -0.085,
+    "games": 14827
+   },
+   {
+    "augment": 1205,
+    "name": "靈活轉換",
+    "rarity": "銀",
+    "champion": "Katarina",
+    "champion_name": "卡特蓮娜",
+    "style": "",
+    "gap": -0.084,
+    "games": 15024
+   },
+   {
+    "augment": 1181,
+    "name": "重型打手",
+    "rarity": "銀",
+    "champion": "Hecarim",
+    "champion_name": "赫克林",
+    "style": "",
+    "gap": -0.082,
+    "games": 7269
+   },
+   {
+    "augment": 3131,
+    "name": "屹立不退",
+    "rarity": "金",
+    "champion": "TwistedFate",
+    "champion_name": "逆命",
+    "style": "物攻暴擊",
+    "gap": -0.082,
+    "games": 6753
+   },
+   {
+    "augment": 1129,
+    "name": "射手法師",
+    "rarity": "金",
+    "champion": "Katarina",
+    "champion_name": "卡特蓮娜",
+    "style": "",
+    "gap": -0.079,
+    "games": 35674
    },
    {
     "augment": 1036,
@@ -252,7 +422,17 @@
     "champion_name": "逆命",
     "style": "物攻暴擊",
     "gap": -0.079,
-    "games": 3625
+    "games": 7282
+   },
+   {
+    "augment": 2018,
+    "name": "純粹 - 法師",
+    "rarity": "銀",
+    "champion": "Ambessa",
+    "champion_name": "安比薩",
+    "style": "",
+    "gap": -0.078,
+    "games": 3508
    },
    {
     "augment": 1011,
@@ -261,58 +441,48 @@
     "champion": "Yasuo",
     "champion_name": "犽宿",
     "style": "",
-    "gap": -0.079,
-    "games": 5173
+    "gap": -0.078,
+    "games": 10426
    },
    {
-    "augment": 1181,
-    "name": "重型打手",
-    "rarity": "銀",
-    "champion": "Hecarim",
-    "champion_name": "赫克林",
+    "augment": 1115,
+    "name": "頂狙武器",
+    "rarity": "稜鏡",
+    "champion": "Fiora",
+    "champion_name": "菲歐拉",
     "style": "",
     "gap": -0.078,
-    "games": 3624
+    "games": 4116
    },
    {
-    "augment": 3131,
-    "name": "屹立不退",
-    "rarity": "金",
+    "augment": 1087,
+    "name": "颱風",
+    "rarity": "銀",
     "champion": "TwistedFate",
     "champion_name": "逆命",
     "style": "物攻暴擊",
     "gap": -0.077,
-    "games": 3370
+    "games": 6917
    },
    {
-    "augment": 1129,
-    "name": "射手法師",
+    "augment": 1077,
+    "name": "靈魂虹吸",
     "rarity": "金",
-    "champion": "Katarina",
-    "champion_name": "卡特蓮娜",
-    "style": "",
-    "gap": -0.077,
-    "games": 17404
+    "champion": "TwistedFate",
+    "champion_name": "逆命",
+    "style": "物攻暴擊",
+    "gap": -0.076,
+    "games": 4347
    },
    {
-    "augment": 2010,
-    "name": "雙重命中",
-    "rarity": "稜鏡",
+    "augment": 1036,
+    "name": "煽風點火",
+    "rarity": "金",
     "champion": "Corki",
     "champion_name": "庫奇",
     "style": "",
-    "gap": -0.074,
-    "games": 12930
-   },
-   {
-    "augment": 1019,
-    "name": "衝鋒",
-    "rarity": "稜鏡",
-    "champion": "Khazix",
-    "champion_name": "卡力斯",
-    "style": "",
-    "gap": -0.073,
-    "games": 4814
+    "gap": -0.075,
+    "games": 9219
    },
    {
     "augment": 1328,
@@ -321,8 +491,58 @@
     "champion": "Shaco",
     "champion_name": "薩科",
     "style": "物攻刺客",
-    "gap": -0.072,
-    "games": 9523
+    "gap": -0.075,
+    "games": 18871
+   },
+   {
+    "augment": 2010,
+    "name": "雙重命中",
+    "rarity": "稜鏡",
+    "champion": "Corki",
+    "champion_name": "庫奇",
+    "style": "",
+    "gap": -0.075,
+    "games": 25369
+   },
+   {
+    "augment": 2116,
+    "name": "追求力量",
+    "rarity": "金",
+    "champion": "Corki",
+    "champion_name": "庫奇",
+    "style": "",
+    "gap": -0.074,
+    "games": 11608
+   },
+   {
+    "augment": 2018,
+    "name": "純粹 - 法師",
+    "rarity": "銀",
+    "champion": "Udyr",
+    "champion_name": "烏迪爾",
+    "style": "法術 R",
+    "gap": -0.073,
+    "games": 3635
+   },
+   {
+    "augment": 3016,
+    "name": "三度傷害",
+    "rarity": "稜鏡",
+    "champion": "Teemo",
+    "champion_name": "提摩",
+    "style": "",
+    "gap": -0.073,
+    "games": 4946
+   },
+   {
+    "augment": 2116,
+    "name": "追求力量",
+    "rarity": "金",
+    "champion": "Jayce",
+    "champion_name": "杰西",
+    "style": "",
+    "gap": -0.073,
+    "games": 8172
    },
    {
     "augment": 2091,
@@ -332,27 +552,17 @@
     "champion_name": "杰西",
     "style": "",
     "gap": -0.072,
-    "games": 4183
+    "games": 8415
    },
    {
-    "augment": 1344,
-    "name": "最終型態",
+    "augment": 1019,
+    "name": "衝鋒",
     "rarity": "稜鏡",
-    "champion": "TahmKench",
-    "champion_name": "貪啃奇",
+    "champion": "Khazix",
+    "champion_name": "卡力斯",
     "style": "",
     "gap": -0.071,
-    "games": 3933
-   },
-   {
-    "augment": 1051,
-    "name": "亮起來！",
-    "rarity": "銀",
-    "champion": "TwistedFate",
-    "champion_name": "逆命",
-    "style": "物攻暴擊",
-    "gap": -0.071,
-    "games": 3052
+    "games": 9735
    },
    {
     "augment": 1036,
@@ -362,7 +572,17 @@
     "champion_name": "路西恩",
     "style": "",
     "gap": -0.07,
-    "games": 6057
+    "games": 11970
+   },
+   {
+    "augment": 2010,
+    "name": "雙重命中",
+    "rarity": "稜鏡",
+    "champion": "Lucian",
+    "champion_name": "路西恩",
+    "style": "",
+    "gap": -0.069,
+    "games": 42521
    },
    {
     "augment": 1225,
@@ -371,58 +591,8 @@
     "champion": "Smolder",
     "champion_name": "史矛德",
     "style": "",
-    "gap": -0.07,
-    "games": 8311
-   },
-   {
-    "augment": 2010,
-    "name": "雙重命中",
-    "rarity": "稜鏡",
-    "champion": "Lucian",
-    "champion_name": "路西恩",
-    "style": "",
     "gap": -0.069,
-    "games": 21233
-   },
-   {
-    "augment": 2010,
-    "name": "雙重命中",
-    "rarity": "稜鏡",
-    "champion": "MissFortune",
-    "champion_name": "好運姐",
-    "style": "物攻射手",
-    "gap": -0.069,
-    "games": 8785
-   },
-   {
-    "augment": 2099,
-    "name": "昇華儀式",
-    "rarity": "稜鏡",
-    "champion": "Viego",
-    "champion_name": "維爾戈",
-    "style": "",
-    "gap": -0.068,
-    "games": 5615
-   },
-   {
-    "augment": 1047,
-    "name": "痛恨一擊",
-    "rarity": "金",
-    "champion": "Shaco",
-    "champion_name": "薩科",
-    "style": "物攻刺客",
-    "gap": -0.067,
-    "games": 18971
-   },
-   {
-    "augment": 1047,
-    "name": "痛恨一擊",
-    "rarity": "金",
-    "champion": "TwistedFate",
-    "champion_name": "逆命",
-    "style": "物攻暴擊",
-    "gap": -0.066,
-    "games": 3236
+    "games": 16913
    },
    {
     "augment": 2136,
@@ -431,168 +601,38 @@
     "champion": "Yasuo",
     "champion_name": "犽宿",
     "style": "",
-    "gap": -0.066,
-    "games": 5369
+    "gap": -0.069,
+    "games": 10809
    },
    {
-    "augment": 1019,
-    "name": "衝鋒",
-    "rarity": "稜鏡",
-    "champion": "Yone",
-    "champion_name": "犽凝",
-    "style": "",
-    "gap": -0.066,
-    "games": 9397
-   },
-   {
-    "augment": 1019,
-    "name": "衝鋒",
-    "rarity": "稜鏡",
-    "champion": "Viego",
-    "champion_name": "維爾戈",
-    "style": "",
-    "gap": -0.065,
-    "games": 4763
-   },
-   {
-    "augment": 1004,
-    "name": "基本功夫",
-    "rarity": "稜鏡",
-    "champion": "Shaco",
-    "champion_name": "薩科",
-    "style": "法術 W、R",
-    "gap": -0.064,
-    "games": 16301
-   },
-   {
-    "augment": 1079,
-    "name": "戰爭交響曲",
-    "rarity": "稜鏡",
-    "champion": "Lucian",
-    "champion_name": "路西恩",
-    "style": "",
-    "gap": -0.064,
-    "games": 11023
-   },
-   {
-    "augment": 1022,
-    "name": "手腳麻利",
-    "rarity": "銀",
-    "champion": "TwistedFate",
-    "champion_name": "逆命",
-    "style": "物攻暴擊",
-    "gap": -0.063,
-    "games": 6446
-   },
-   {
-    "augment": 3016,
-    "name": "三度傷害",
-    "rarity": "稜鏡",
-    "champion": "Aphelios",
-    "champion_name": "亞菲利歐",
-    "style": "",
-    "gap": -0.061,
-    "games": 4228
-   },
-   {
-    "augment": 1133,
-    "name": "魔法導彈",
-    "rarity": "金",
-    "champion": "Corki",
-    "champion_name": "庫奇",
-    "style": "",
-    "gap": -0.061,
-    "games": 8246
-   },
-   {
-    "augment": 3085,
-    "name": "活力流轉",
-    "rarity": "銀",
-    "champion": "TwistedFate",
-    "champion_name": "逆命",
-    "style": "物攻暴擊",
-    "gap": -0.06,
-    "games": 7489
-   },
-   {
-    "augment": 1048,
-    "name": "寶石手套",
-    "rarity": "稜鏡",
-    "champion": "Katarina",
-    "champion_name": "卡特蓮娜",
-    "style": "",
-    "gap": -0.06,
-    "games": 21113
-   },
-   {
-    "augment": 1388,
-    "name": "無限循環",
-    "rarity": "稜鏡",
-    "champion": "Corki",
-    "champion_name": "庫奇",
-    "style": "",
-    "gap": -0.06,
-    "games": 7464
-   },
-   {
-    "augment": 2139,
-    "name": "豪豬",
-    "rarity": "金",
-    "champion": "TahmKench",
-    "champion_name": "貪啃奇",
-    "style": "",
-    "gap": -0.06,
-    "games": 11572
-   },
-   {
-    "augment": 1081,
-    "name": "輕舞飛揚",
-    "rarity": "稜鏡",
-    "champion": "Lucian",
-    "champion_name": "路西恩",
-    "style": "",
-    "gap": -0.059,
-    "games": 6300
-   },
-   {
-    "augment": 1058,
-    "name": "祕術拳擊",
-    "rarity": "稜鏡",
-    "champion": "Shaco",
-    "champion_name": "薩科",
-    "style": "物攻刺客",
-    "gap": -0.058,
-    "games": 3261
-   },
-   {
-    "augment": 1058,
-    "name": "祕術拳擊",
-    "rarity": "稜鏡",
-    "champion": "Belveth",
-    "champion_name": "貝爾薇斯",
-    "style": "",
-    "gap": -0.058,
-    "games": 15943
-   },
-   {
-    "augment": 1077,
-    "name": "靈魂虹吸",
+    "augment": 2091,
+    "name": "無盡屠滅",
     "rarity": "金",
     "champion": "Shaco",
     "champion_name": "薩科",
     "style": "物攻刺客",
-    "gap": -0.058,
-    "games": 20171
+    "gap": -0.069,
+    "games": 4779
    },
    {
-    "augment": 1081,
-    "name": "輕舞飛揚",
+    "augment": 1036,
+    "name": "煽風點火",
+    "rarity": "金",
+    "champion": "Draven",
+    "champion_name": "達瑞文",
+    "style": "",
+    "gap": -0.068,
+    "games": 5547
+   },
+   {
+    "augment": 2010,
+    "name": "雙重命中",
     "rarity": "稜鏡",
     "champion": "Draven",
     "champion_name": "達瑞文",
     "style": "",
-    "gap": -0.058,
-    "games": 4318
+    "gap": -0.068,
+    "games": 28436
    },
    {
     "augment": 2103,
@@ -601,68 +641,278 @@
     "champion": "Corki",
     "champion_name": "庫奇",
     "style": "",
-    "gap": -0.058,
-    "games": 4028
+    "gap": -0.068,
+    "games": 7791
+   },
+   {
+    "augment": 2099,
+    "name": "昇華儀式",
+    "rarity": "稜鏡",
+    "champion": "Viego",
+    "champion_name": "維爾戈",
+    "style": "",
+    "gap": -0.066,
+    "games": 11146
+   },
+   {
+    "augment": 1344,
+    "name": "最終型態",
+    "rarity": "稜鏡",
+    "champion": "TahmKench",
+    "champion_name": "貪啃奇",
+    "style": "",
+    "gap": -0.066,
+    "games": 7755
+   },
+   {
+    "augment": 1051,
+    "name": "亮起來！",
+    "rarity": "銀",
+    "champion": "TwistedFate",
+    "champion_name": "逆命",
+    "style": "物攻暴擊",
+    "gap": -0.066,
+    "games": 6103
+   },
+   {
+    "augment": 1047,
+    "name": "痛恨一擊",
+    "rarity": "金",
+    "champion": "TwistedFate",
+    "champion_name": "逆命",
+    "style": "物攻暴擊",
+    "gap": -0.065,
+    "games": 6573
+   },
+   {
+    "augment": 2010,
+    "name": "雙重命中",
+    "rarity": "稜鏡",
+    "champion": "Samira",
+    "champion_name": "煞蜜拉",
+    "style": "",
+    "gap": -0.064,
+    "games": 6668
+   },
+   {
+    "augment": 1047,
+    "name": "痛恨一擊",
+    "rarity": "金",
+    "champion": "Shaco",
+    "champion_name": "薩科",
+    "style": "物攻刺客",
+    "gap": -0.064,
+    "games": 37991
+   },
+   {
+    "augment": 3016,
+    "name": "三度傷害",
+    "rarity": "稜鏡",
+    "champion": "MissFortune",
+    "champion_name": "好運姐",
+    "style": "物攻射手",
+    "gap": -0.064,
+    "games": 5852
+   },
+   {
+    "augment": 1022,
+    "name": "手腳麻利",
+    "rarity": "銀",
+    "champion": "TwistedFate",
+    "champion_name": "逆命",
+    "style": "物攻暴擊",
+    "gap": -0.064,
+    "games": 12930
+   },
+   {
+    "augment": 1081,
+    "name": "輕舞飛揚",
+    "rarity": "稜鏡",
+    "champion": "Lucian",
+    "champion_name": "路西恩",
+    "style": "",
+    "gap": -0.063,
+    "games": 12647
+   },
+   {
+    "augment": 3085,
+    "name": "活力流轉",
+    "rarity": "銀",
+    "champion": "TwistedFate",
+    "champion_name": "逆命",
+    "style": "物攻暴擊",
+    "gap": -0.063,
+    "games": 15087
+   },
+   {
+    "augment": 1019,
+    "name": "衝鋒",
+    "rarity": "稜鏡",
+    "champion": "Yone",
+    "champion_name": "犽凝",
+    "style": "",
+    "gap": -0.062,
+    "games": 19124
    },
    {
     "augment": 1079,
     "name": "戰爭交響曲",
     "rarity": "稜鏡",
+    "champion": "Lucian",
+    "champion_name": "路西恩",
+    "style": "",
+    "gap": -0.062,
+    "games": 21996
+   },
+   {
+    "augment": 1019,
+    "name": "衝鋒",
+    "rarity": "稜鏡",
+    "champion": "Viego",
+    "champion_name": "維爾戈",
+    "style": "",
+    "gap": -0.062,
+    "games": 9707
+   },
+   {
+    "augment": 1081,
+    "name": "輕舞飛揚",
+    "rarity": "稜鏡",
     "champion": "Graves",
     "champion_name": "葛雷夫",
     "style": "",
-    "gap": -0.058,
-    "games": 6670
+    "gap": -0.061,
+    "games": 4962
    },
    {
-    "augment": 1206,
-    "name": "轉換惡作劇",
-    "rarity": "銀",
-    "champion": "Kaisa",
-    "champion_name": "凱莎",
-    "style": "物攻射手",
-    "gap": -0.057,
-    "games": 4915
-   },
-   {
-    "augment": 1054,
-    "name": "雙修大師",
+    "augment": 1004,
+    "name": "基本功夫",
     "rarity": "稜鏡",
-    "champion": "Teemo",
-    "champion_name": "提摩",
-    "style": "",
-    "gap": -0.057,
-    "games": 8625
+    "champion": "Shaco",
+    "champion_name": "薩科",
+    "style": "法術 W、R",
+    "gap": -0.061,
+    "games": 33243
    },
    {
-    "augment": 3018,
-    "name": "狂暴一擊",
+    "augment": 1388,
+    "name": "無限循環",
     "rarity": "稜鏡",
-    "champion": "Tryndamere",
-    "champion_name": "泰達米爾",
+    "champion": "Corki",
+    "champion_name": "庫奇",
     "style": "",
-    "gap": -0.057,
-    "games": 15692
+    "gap": -0.061,
+    "games": 14648
    },
    {
-    "augment": 3018,
-    "name": "狂暴一擊",
+    "augment": 1058,
+    "name": "祕術拳擊",
     "rarity": "稜鏡",
     "champion": "Shaco",
     "champion_name": "薩科",
     "style": "物攻刺客",
-    "gap": -0.056,
-    "games": 32477
+    "gap": -0.06,
+    "games": 6578
    },
    {
-    "augment": 2131,
-    "name": "別轉台",
-    "rarity": "銀",
-    "champion": "Velkoz",
-    "champion_name": "威寇茲",
+    "augment": 3016,
+    "name": "三度傷害",
+    "rarity": "稜鏡",
+    "champion": "Aphelios",
+    "champion_name": "亞菲利歐",
+    "style": "",
+    "gap": -0.06,
+    "games": 8610
+   },
+   {
+    "augment": 1058,
+    "name": "祕術拳擊",
+    "rarity": "稜鏡",
+    "champion": "Belveth",
+    "champion_name": "貝爾薇斯",
+    "style": "",
+    "gap": -0.06,
+    "games": 32325
+   },
+   {
+    "augment": 1081,
+    "name": "輕舞飛揚",
+    "rarity": "稜鏡",
+    "champion": "Draven",
+    "champion_name": "達瑞文",
+    "style": "",
+    "gap": -0.06,
+    "games": 8984
+   },
+   {
+    "augment": 1048,
+    "name": "寶石手套",
+    "rarity": "稜鏡",
+    "champion": "Katarina",
+    "champion_name": "卡特蓮娜",
+    "style": "",
+    "gap": -0.059,
+    "games": 43521
+   },
+   {
+    "augment": 1115,
+    "name": "頂狙武器",
+    "rarity": "稜鏡",
+    "champion": "Azir",
+    "champion_name": "阿祈爾",
+    "style": "",
+    "gap": -0.058,
+    "games": 7079
+   },
+   {
+    "augment": 2115,
+    "name": "伸縮手掌黏黏樂",
+    "rarity": "稜鏡",
+    "champion": "TahmKench",
+    "champion_name": "貪啃奇",
+    "style": "",
+    "gap": -0.058,
+    "games": 23029
+   },
+   {
+    "augment": 1079,
+    "name": "戰爭交響曲",
+    "rarity": "稜鏡",
+    "champion": "Jayce",
+    "champion_name": "杰西",
+    "style": "",
+    "gap": -0.058,
+    "games": 5445
+   },
+   {
+    "augment": 3036,
+    "name": "雙招連擊",
+    "rarity": "金",
+    "champion": "Kaisa",
+    "champion_name": "凱莎",
+    "style": "法術 W",
+    "gap": -0.057,
+    "games": 7059
+   },
+   {
+    "augment": 1071,
+    "name": "超狙武器",
+    "rarity": "金",
+    "champion": "Azir",
+    "champion_name": "阿祈爾",
     "style": "",
     "gap": -0.056,
-    "games": 3321
+    "games": 9289
+   },
+   {
+    "augment": 1115,
+    "name": "頂狙武器",
+    "rarity": "稜鏡",
+    "champion": "Lucian",
+    "champion_name": "路西恩",
+    "style": "",
+    "gap": -0.056,
+    "games": 29267
    },
    {
     "augment": 3018,
@@ -672,87 +922,157 @@
     "champion_name": "姍娜",
     "style": "",
     "gap": -0.056,
-    "games": 28347
+    "games": 56302
    },
    {
-    "augment": 1104,
-    "name": "士兵術師",
-    "rarity": "金",
-    "champion": "Ivern",
-    "champion_name": "埃爾文",
+    "augment": 3018,
+    "name": "狂暴一擊",
+    "rarity": "稜鏡",
+    "champion": "Shaco",
+    "champion_name": "薩科",
+    "style": "物攻刺客",
+    "gap": -0.056,
+    "games": 65329
+   },
+   {
+    "augment": 1206,
+    "name": "轉換惡作劇",
+    "rarity": "銀",
+    "champion": "Kaisa",
+    "champion_name": "凱莎",
+    "style": "物攻射手",
+    "gap": -0.056,
+    "games": 9672
+   },
+   {
+    "augment": 1195,
+    "name": "巨人殺手",
+    "rarity": "稜鏡",
+    "champion": "TahmKench",
+    "champion_name": "貪啃奇",
     "style": "",
-    "gap": -0.055,
-    "games": 7741
+    "gap": -0.056,
+    "games": 3374
    },
    {
-    "augment": 1332,
-    "name": "不祥契約",
+    "augment": 1015,
+    "name": "死亡循環",
     "rarity": "稜鏡",
     "champion": "Seraphine",
     "champion_name": "瑟菈紛",
     "style": "",
-    "gap": -0.055,
-    "games": 3368
+    "gap": -0.056,
+    "games": 9605
    },
    {
-    "augment": 3036,
-    "name": "雙招連擊",
+    "augment": 1133,
+    "name": "魔法導彈",
     "rarity": "金",
-    "champion": "Varus",
-    "champion_name": "法洛士",
+    "champion": "Corki",
+    "champion_name": "庫奇",
     "style": "",
     "gap": -0.055,
-    "games": 3750
+    "games": 16207
    },
    {
-    "augment": 3265,
-    "name": "全面強化",
-    "rarity": "銀",
+    "augment": 1054,
+    "name": "雙修大師",
+    "rarity": "稜鏡",
+    "champion": "Teemo",
+    "champion_name": "提摩",
+    "style": "",
+    "gap": -0.054,
+    "games": 17249
+   },
+   {
+    "augment": 2139,
+    "name": "豪豬",
+    "rarity": "金",
     "champion": "TahmKench",
     "champion_name": "貪啃奇",
     "style": "",
-    "gap": -0.055,
-    "games": 30028
+    "gap": -0.054,
+    "games": 23006
    },
    {
-    "augment": 1071,
-    "name": "超狙武器",
+    "augment": 1180,
+    "name": "超強大腦",
     "rarity": "金",
-    "champion": "Azir",
-    "champion_name": "阿祈爾",
-    "style": "",
-    "gap": -0.055,
-    "games": 4837
-   },
-   {
-    "augment": 1115,
-    "name": "頂狙武器",
-    "rarity": "稜鏡",
-    "champion": "Lucian",
-    "champion_name": "路西恩",
+    "champion": "Chogath",
+    "champion_name": "科加斯",
     "style": "",
     "gap": -0.054,
-    "games": 14396
+    "games": 4304
    },
    {
-    "augment": 1115,
-    "name": "頂狙武器",
-    "rarity": "稜鏡",
-    "champion": "Azir",
-    "champion_name": "阿祈爾",
-    "style": "",
-    "gap": -0.054,
-    "games": 3661
-   },
-   {
-    "augment": 1129,
-    "name": "射手法師",
+    "augment": 1077,
+    "name": "靈魂虹吸",
     "rarity": "金",
-    "champion": "Lillia",
-    "champion_name": "莉莉亞",
-    "style": "",
+    "champion": "Shaco",
+    "champion_name": "薩科",
+    "style": "物攻刺客",
     "gap": -0.054,
-    "games": 3141
+    "games": 40352
+   },
+   {
+    "augment": 1006,
+    "name": "劍舞之心",
+    "rarity": "稜鏡",
+    "champion": "Shaco",
+    "champion_name": "薩科",
+    "style": "物攻刺客",
+    "gap": -0.053,
+    "games": 19154
+   },
+   {
+    "augment": 3094,
+    "name": "巫妖思維",
+    "rarity": "銀",
+    "champion": "Karma",
+    "champion_name": "卡瑪",
+    "style": "",
+    "gap": -0.053,
+    "games": 6015
+   },
+   {
+    "augment": 3123,
+    "name": "寶石手鍊",
+    "rarity": "金",
+    "champion": "Senna",
+    "champion_name": "姍娜",
+    "style": "",
+    "gap": -0.053,
+    "games": 42227
+   },
+   {
+    "augment": 3059,
+    "name": "沒有魔力也沒問題",
+    "rarity": "銀",
+    "champion": "Ryze",
+    "champion_name": "雷茲",
+    "style": "",
+    "gap": -0.053,
+    "games": 40690
+   },
+   {
+    "augment": 1063,
+    "name": "俠盜恆毅",
+    "rarity": "金",
+    "champion": "Rengar",
+    "champion_name": "雷葛爾",
+    "style": "",
+    "gap": -0.053,
+    "games": 6187
+   },
+   {
+    "augment": 1079,
+    "name": "戰爭交響曲",
+    "rarity": "稜鏡",
+    "champion": "Draven",
+    "champion_name": "達瑞文",
+    "style": "",
+    "gap": -0.053,
+    "games": 16283
    },
    {
     "augment": 1097,
@@ -762,7 +1082,17 @@
     "champion_name": "卡特蓮娜",
     "style": "",
     "gap": -0.053,
-    "games": 5322
+    "games": 10997
+   },
+   {
+    "augment": 1079,
+    "name": "戰爭交響曲",
+    "rarity": "稜鏡",
+    "champion": "Graves",
+    "champion_name": "葛雷夫",
+    "style": "",
+    "gap": -0.053,
+    "games": 13370
    },
    {
     "augment": 3049,
@@ -771,78 +1101,48 @@
     "champion": "TahmKench",
     "champion_name": "貪啃奇",
     "style": "",
-    "gap": -0.053,
-    "games": 40992
+    "gap": -0.052,
+    "games": 81226
    },
    {
-    "augment": 3123,
-    "name": "寶石手鍊",
-    "rarity": "金",
-    "champion": "Senna",
-    "champion_name": "姍娜",
+    "augment": 2018,
+    "name": "純粹 - 法師",
+    "rarity": "銀",
+    "champion": "Ryze",
+    "champion_name": "雷茲",
     "style": "",
     "gap": -0.052,
-    "games": 21191
+    "games": 29516
    },
    {
-    "augment": 1015,
-    "name": "死亡循環",
-    "rarity": "稜鏡",
-    "champion": "Seraphine",
-    "champion_name": "瑟菈紛",
+    "augment": 3265,
+    "name": "全面強化",
+    "rarity": "銀",
+    "champion": "TahmKench",
+    "champion_name": "貪啃奇",
     "style": "",
-    "gap": -0.051,
-    "games": 4924
-   },
-   {
-    "augment": 1006,
-    "name": "劍舞之心",
-    "rarity": "稜鏡",
-    "champion": "Shaco",
-    "champion_name": "薩科",
-    "style": "物攻刺客",
-    "gap": -0.051,
-    "games": 9430
+    "gap": -0.052,
+    "games": 59755
    },
    {
     "augment": 1115,
     "name": "頂狙武器",
     "rarity": "稜鏡",
-    "champion": "Kaisa",
-    "champion_name": "凱莎",
-    "style": "物攻射手",
+    "champion": "Irelia",
+    "champion_name": "伊瑞莉雅",
+    "style": "",
     "gap": -0.051,
-    "games": 9229
+    "games": 4983
    },
    {
-    "augment": 1006,
-    "name": "劍舞之心",
+    "augment": 1048,
+    "name": "寶石手套",
     "rarity": "稜鏡",
-    "champion": "Jayce",
-    "champion_name": "杰西",
+    "champion": "Yasuo",
+    "champion_name": "犽宿",
     "style": "",
-    "gap": -0.05,
-    "games": 6038
-   },
-   {
-    "augment": 2102,
-    "name": "壓力鍋",
-    "rarity": "金",
-    "champion": "Nasus",
-    "champion_name": "納瑟斯",
-    "style": "",
-    "gap": -0.05,
-    "games": 4162
-   },
-   {
-    "augment": 3036,
-    "name": "雙招連擊",
-    "rarity": "金",
-    "champion": "Kaisa",
-    "champion_name": "凱莎",
-    "style": "法術 W",
-    "gap": -0.05,
-    "games": 3500
+    "gap": -0.051,
+    "games": 39064
    },
    {
     "augment": 1071,
@@ -851,18 +1151,28 @@
     "champion": "Fiora",
     "champion_name": "菲歐拉",
     "style": "",
-    "gap": -0.049,
-    "games": 4672
+    "gap": -0.051,
+    "games": 9260
    },
    {
-    "augment": 3059,
-    "name": "沒有魔力也沒問題",
-    "rarity": "銀",
-    "champion": "Ryze",
-    "champion_name": "雷茲",
+    "augment": 1104,
+    "name": "士兵術師",
+    "rarity": "金",
+    "champion": "Ivern",
+    "champion_name": "埃爾文",
     "style": "",
-    "gap": -0.049,
-    "games": 20486
+    "gap": -0.051,
+    "games": 16393
+   },
+   {
+    "augment": 3036,
+    "name": "雙招連擊",
+    "rarity": "金",
+    "champion": "Corki",
+    "champion_name": "庫奇",
+    "style": "",
+    "gap": -0.05,
+    "games": 6608
    },
    {
     "augment": 2098,
@@ -871,8 +1181,8 @@
     "champion": "Shaco",
     "champion_name": "薩科",
     "style": "物攻刺客",
-    "gap": -0.048,
-    "games": 3389
+    "gap": -0.05,
+    "games": 6657
    },
    {
     "augment": 2098,
@@ -881,8 +1191,68 @@
     "champion": "Shaco",
     "champion_name": "薩科",
     "style": "法術 W、R",
+    "gap": -0.05,
+    "games": 6657
+   },
+   {
+    "augment": 3036,
+    "name": "雙招連擊",
+    "rarity": "金",
+    "champion": "Nidalee",
+    "champion_name": "奈德麗",
+    "style": "",
+    "gap": -0.05,
+    "games": 3168
+   },
+   {
+    "augment": 3036,
+    "name": "雙招連擊",
+    "rarity": "金",
+    "champion": "Qiyana",
+    "champion_name": "姬亞娜",
+    "style": "",
+    "gap": -0.049,
+    "games": 4207
+   },
+   {
+    "augment": 1115,
+    "name": "頂狙武器",
+    "rarity": "稜鏡",
+    "champion": "TwistedFate",
+    "champion_name": "逆命",
+    "style": "物攻暴擊",
+    "gap": -0.049,
+    "games": 26207
+   },
+   {
+    "augment": 2102,
+    "name": "壓力鍋",
+    "rarity": "金",
+    "champion": "Nasus",
+    "champion_name": "納瑟斯",
+    "style": "",
+    "gap": -0.049,
+    "games": 8415
+   },
+   {
+    "augment": 3036,
+    "name": "雙招連擊",
+    "rarity": "金",
+    "champion": "Varus",
+    "champion_name": "法洛士",
+    "style": "",
     "gap": -0.048,
-    "games": 3389
+    "games": 7466
+   },
+   {
+    "augment": 1344,
+    "name": "最終型態",
+    "rarity": "稜鏡",
+    "champion": "Galio",
+    "champion_name": "加里歐",
+    "style": "",
+    "gap": -0.047,
+    "games": 3006
    },
    {
     "augment": 1225,
@@ -892,47 +1262,47 @@
     "champion_name": "路西恩",
     "style": "",
     "gap": -0.047,
-    "games": 23597
+    "games": 47260
    },
    {
-    "augment": 1077,
-    "name": "靈魂虹吸",
-    "rarity": "金",
-    "champion": "Kaisa",
-    "champion_name": "凱莎",
-    "style": "物攻射手",
+    "augment": 3134,
+    "name": "孤勇者",
+    "rarity": "銀",
+    "champion": "Shaco",
+    "champion_name": "薩科",
+    "style": "物攻刺客",
     "gap": -0.047,
-    "games": 8106
+    "games": 5706
    },
    {
-    "augment": 1225,
-    "name": "雙刀流",
-    "rarity": "稜鏡",
-    "champion": "Teemo",
-    "champion_name": "提摩",
+    "augment": 1129,
+    "name": "射手法師",
+    "rarity": "金",
+    "champion": "Lillia",
+    "champion_name": "莉莉亞",
     "style": "",
     "gap": -0.046,
-    "games": 6675
+    "games": 6199
    },
    {
-    "augment": 2131,
-    "name": "別轉台",
+    "augment": 1080,
+    "name": "毫髮無傷",
     "rarity": "銀",
-    "champion": "MissFortune",
-    "champion_name": "好運姐",
-    "style": "物攻射手",
+    "champion": "TwistedFate",
+    "champion_name": "逆命",
+    "style": "物攻暴擊",
     "gap": -0.046,
-    "games": 3045
+    "games": 4687
    },
    {
-    "augment": 2131,
-    "name": "別轉台",
-    "rarity": "銀",
-    "champion": "MissFortune",
-    "champion_name": "好運姐",
-    "style": "法術 E",
+    "augment": 1058,
+    "name": "祕術拳擊",
+    "rarity": "稜鏡",
+    "champion": "Nilah",
+    "champion_name": "淣菈",
+    "style": "",
     "gap": -0.046,
-    "games": 3045
+    "games": 4359
    },
    {
     "augment": 1373,
@@ -941,8 +1311,8 @@
     "champion": "Karthus",
     "champion_name": "卡爾瑟斯",
     "style": "",
-    "gap": -0.045,
-    "games": 87714
+    "gap": -0.046,
+    "games": 174670
    },
    {
     "augment": 1206,
@@ -951,8 +1321,58 @@
     "champion": "Shaco",
     "champion_name": "薩科",
     "style": "物攻刺客",
-    "gap": -0.044,
-    "games": 15691
+    "gap": -0.046,
+    "games": 31412
+   },
+   {
+    "augment": 1018,
+    "name": "巨像之勇氣",
+    "rarity": "稜鏡",
+    "champion": "Morgana",
+    "champion_name": "魔甘娜",
+    "style": "",
+    "gap": -0.045,
+    "games": 5869
+   },
+   {
+    "augment": 1077,
+    "name": "靈魂虹吸",
+    "rarity": "金",
+    "champion": "Kaisa",
+    "champion_name": "凱莎",
+    "style": "物攻射手",
+    "gap": -0.045,
+    "games": 16129
+   },
+   {
+    "augment": 1225,
+    "name": "雙刀流",
+    "rarity": "稜鏡",
+    "champion": "Jayce",
+    "champion_name": "杰西",
+    "style": "",
+    "gap": -0.045,
+    "games": 6088
+   },
+   {
+    "augment": 1080,
+    "name": "毫髮無傷",
+    "rarity": "銀",
+    "champion": "Shaco",
+    "champion_name": "薩科",
+    "style": "物攻刺客",
+    "gap": -0.045,
+    "games": 25028
+   },
+   {
+    "augment": 1013,
+    "name": "天界之身",
+    "rarity": "金",
+    "champion": "Nasus",
+    "champion_name": "納瑟斯",
+    "style": "",
+    "gap": -0.045,
+    "games": 12754
    },
    {
     "augment": 1390,
@@ -961,58 +1381,18 @@
     "champion": "Katarina",
     "champion_name": "卡特蓮娜",
     "style": "",
-    "gap": -0.044,
-    "games": 14185
+    "gap": -0.045,
+    "games": 29360
    },
    {
-    "augment": 1206,
-    "name": "轉換惡作劇",
-    "rarity": "銀",
-    "champion": "XinZhao",
-    "champion_name": "趙信",
-    "style": "",
-    "gap": -0.043,
-    "games": 6070
-   },
-   {
-    "augment": 3094,
-    "name": "巫妖思維",
-    "rarity": "銀",
-    "champion": "Hwei",
-    "champion_name": "赫威",
-    "style": "",
-    "gap": -0.043,
-    "games": 3371
-   },
-   {
-    "augment": 1092,
-    "name": "見縫插針",
-    "rarity": "金",
-    "champion": "Draven",
-    "champion_name": "達瑞文",
-    "style": "",
-    "gap": -0.042,
-    "games": 35672
-   },
-   {
-    "augment": 1388,
-    "name": "無限循環",
+    "augment": 1225,
+    "name": "雙刀流",
     "rarity": "稜鏡",
-    "champion": "Ryze",
-    "champion_name": "雷茲",
+    "champion": "Teemo",
+    "champion_name": "提摩",
     "style": "",
-    "gap": -0.042,
-    "games": 16191
-   },
-   {
-    "augment": 1029,
-    "name": "幻影武器",
-    "rarity": "金",
-    "champion": "Sylas",
-    "champion_name": "賽勒斯",
-    "style": "",
-    "gap": -0.042,
-    "games": 24493
+    "gap": -0.044,
+    "games": 13499
    },
    {
     "augment": 3131,
@@ -1021,8 +1401,98 @@
     "champion": "Teemo",
     "champion_name": "提摩",
     "style": "",
+    "gap": -0.044,
+    "games": 11694
+   },
+   {
+    "augment": 1092,
+    "name": "見縫插針",
+    "rarity": "金",
+    "champion": "Draven",
+    "champion_name": "達瑞文",
+    "style": "",
+    "gap": -0.044,
+    "games": 73176
+   },
+   {
+    "augment": 1029,
+    "name": "幻影武器",
+    "rarity": "金",
+    "champion": "Sylas",
+    "champion_name": "賽勒斯",
+    "style": "",
+    "gap": -0.044,
+    "games": 48492
+   },
+   {
+    "augment": 1388,
+    "name": "無限循環",
+    "rarity": "稜鏡",
+    "champion": "Ryze",
+    "champion_name": "雷茲",
+    "style": "",
+    "gap": -0.043,
+    "games": 32355
+   },
+   {
+    "augment": 1045,
+    "name": "煉獄使者",
+    "rarity": "稜鏡",
+    "champion": "Smolder",
+    "champion_name": "史矛德",
+    "style": "",
+    "gap": -0.043,
+    "games": 15327
+   },
+   {
+    "augment": 1098,
+    "name": "腳程加速",
+    "rarity": "金",
+    "champion": "Corki",
+    "champion_name": "庫奇",
+    "style": "",
+    "gap": -0.043,
+    "games": 5034
+   },
+   {
+    "augment": 2131,
+    "name": "別轉台",
+    "rarity": "銀",
+    "champion": "Velkoz",
+    "champion_name": "威寇茲",
+    "style": "",
+    "gap": -0.042,
+    "games": 6532
+   },
+   {
+    "augment": 1344,
+    "name": "最終型態",
+    "rarity": "稜鏡",
+    "champion": "Karthus",
+    "champion_name": "卡爾瑟斯",
+    "style": "",
+    "gap": -0.042,
+    "games": 3048
+   },
+   {
+    "augment": 1225,
+    "name": "雙刀流",
+    "rarity": "稜鏡",
+    "champion": "Fiora",
+    "champion_name": "菲歐拉",
+    "style": "",
     "gap": -0.041,
-    "games": 5839
+    "games": 7153
+   },
+   {
+    "augment": 3094,
+    "name": "巫妖思維",
+    "rarity": "銀",
+    "champion": "Katarina",
+    "champion_name": "卡特蓮娜",
+    "style": "",
+    "gap": -0.041,
+    "games": 9427
    },
    {
     "augment": 1314,
@@ -1032,7 +1502,7 @@
     "champion_name": "卡瑪",
     "style": "",
     "gap": -0.041,
-    "games": 6006
+    "games": 12415
    },
    {
     "augment": 1045,
@@ -1042,67 +1512,57 @@
     "champion_name": "星朵拉",
     "style": "",
     "gap": -0.04,
-    "games": 6273
+    "games": 12519
    },
    {
-    "augment": 3094,
-    "name": "巫妖思維",
+    "augment": 1007,
+    "name": "蠻力重擊",
     "rarity": "銀",
-    "champion": "Katarina",
-    "champion_name": "卡特蓮娜",
-    "style": "",
+    "champion": "Shaco",
+    "champion_name": "薩科",
+    "style": "物攻刺客",
     "gap": -0.04,
-    "games": 4540
-   },
-   {
-    "augment": 1045,
-    "name": "煉獄使者",
-    "rarity": "稜鏡",
-    "champion": "Smolder",
-    "champion_name": "史矛德",
-    "style": "",
-    "gap": -0.039,
-    "games": 7556
-   },
-   {
-    "augment": 2103,
-    "name": "超遠射擊",
-    "rarity": "金",
-    "champion": "Ahri",
-    "champion_name": "阿璃",
-    "style": "",
-    "gap": -0.039,
-    "games": 5825
+    "games": 52781
    },
    {
     "augment": 1225,
     "name": "雙刀流",
     "rarity": "稜鏡",
-    "champion": "Fiora",
-    "champion_name": "菲歐拉",
+    "champion": "Katarina",
+    "champion_name": "卡特蓮娜",
     "style": "",
     "gap": -0.039,
-    "games": 3620
+    "games": 24520
    },
    {
-    "augment": 1331,
-    "name": "幻焰之誓",
-    "rarity": "稜鏡",
-    "champion": "Yuumi",
-    "champion_name": "悠咪",
+    "augment": 2103,
+    "name": "超遠射擊",
+    "rarity": "金",
+    "champion": "Zoe",
+    "champion_name": "柔依",
     "style": "",
     "gap": -0.039,
-    "games": 5264
+    "games": 5546
    },
    {
-    "augment": 1058,
-    "name": "祕術拳擊",
+    "augment": 1388,
+    "name": "無限循環",
     "rarity": "稜鏡",
-    "champion": "Viego",
-    "champion_name": "維爾戈",
+    "champion": "Udyr",
+    "champion_name": "烏迪爾",
+    "style": "法術 R",
+    "gap": -0.038,
+    "games": 4078
+   },
+   {
+    "augment": 1181,
+    "name": "重型打手",
+    "rarity": "銀",
+    "champion": "Singed",
+    "champion_name": "辛吉德",
     "style": "",
-    "gap": -0.039,
-    "games": 6776
+    "gap": -0.038,
+    "games": 4662
    },
    {
     "augment": 1007,
@@ -1112,47 +1572,27 @@
     "champion_name": "凱莎",
     "style": "物攻射手",
     "gap": -0.038,
-    "games": 10817
+    "games": 21965
    },
    {
     "augment": 1225,
     "name": "雙刀流",
     "rarity": "稜鏡",
-    "champion": "Ezreal",
-    "champion_name": "伊澤瑞爾",
+    "champion": "Yasuo",
+    "champion_name": "犽宿",
     "style": "",
     "gap": -0.038,
-    "games": 7075
+    "games": 70078
    },
    {
-    "augment": 3094,
-    "name": "巫妖思維",
+    "augment": 3085,
+    "name": "活力流轉",
     "rarity": "銀",
-    "champion": "Malzahar",
-    "champion_name": "馬爾札哈",
+    "champion": "Jayce",
+    "champion_name": "杰西",
     "style": "",
     "gap": -0.037,
-    "games": 4260
-   },
-   {
-    "augment": 1056,
-    "name": "因心成體",
-    "rarity": "銀",
-    "champion": "Leona",
-    "champion_name": "雷歐娜",
-    "style": "",
-    "gap": -0.037,
-    "games": 3898
-   },
-   {
-    "augment": 1141,
-    "name": "全部都給你",
-    "rarity": "金",
-    "champion": "Taric",
-    "champion_name": "塔里克",
-    "style": "",
-    "gap": -0.037,
-    "games": 3259
+    "games": 18219
    },
    {
     "augment": 3048,
@@ -1162,87 +1602,17 @@
     "champion_name": "吶兒",
     "style": "",
     "gap": -0.037,
-    "games": 5054
+    "games": 9907
    },
    {
-    "augment": 1080,
-    "name": "毫髮無傷",
-    "rarity": "銀",
-    "champion": "Shaco",
-    "champion_name": "薩科",
-    "style": "物攻刺客",
-    "gap": -0.037,
-    "games": 12559
-   },
-   {
-    "augment": 1007,
-    "name": "蠻力重擊",
-    "rarity": "銀",
-    "champion": "Shaco",
-    "champion_name": "薩科",
-    "style": "物攻刺客",
-    "gap": -0.036,
-    "games": 26406
-   },
-   {
-    "augment": 1056,
-    "name": "因心成體",
-    "rarity": "銀",
-    "champion": "Karma",
-    "champion_name": "卡瑪",
-    "style": "",
-    "gap": -0.036,
-    "games": 3148
-   },
-   {
-    "augment": 3085,
-    "name": "活力流轉",
-    "rarity": "銀",
-    "champion": "Jayce",
-    "champion_name": "杰西",
-    "style": "",
-    "gap": -0.036,
-    "games": 8977
-   },
-   {
-    "augment": 1225,
-    "name": "雙刀流",
+    "augment": 1331,
+    "name": "幻焰之誓",
     "rarity": "稜鏡",
-    "champion": "Katarina",
-    "champion_name": "卡特蓮娜",
+    "champion": "Yuumi",
+    "champion_name": "悠咪",
     "style": "",
-    "gap": -0.035,
-    "games": 11766
-   },
-   {
-    "augment": 2132,
-    "name": "術士果汁盒",
-    "rarity": "金",
-    "champion": "Swain",
-    "champion_name": "斯溫",
-    "style": "",
-    "gap": -0.035,
-    "games": 42969
-   },
-   {
-    "augment": 3094,
-    "name": "巫妖思維",
-    "rarity": "銀",
-    "champion": "Morgana",
-    "champion_name": "魔甘娜",
-    "style": "",
-    "gap": -0.034,
-    "games": 8456
-   },
-   {
-    "augment": 1373,
-    "name": "縮小引擎",
-    "rarity": "金",
-    "champion": "Corki",
-    "champion_name": "庫奇",
-    "style": "",
-    "gap": -0.034,
-    "games": 11204
+    "gap": -0.037,
+    "games": 10857
    },
    {
     "augment": 1077,
@@ -1251,18 +1621,98 @@
     "champion": "Senna",
     "champion_name": "姍娜",
     "style": "",
-    "gap": -0.034,
-    "games": 30326
+    "gap": -0.037,
+    "games": 59662
    },
    {
-    "augment": 1045,
-    "name": "煉獄使者",
+    "augment": 1058,
+    "name": "祕術拳擊",
     "rarity": "稜鏡",
-    "champion": "Orianna",
-    "champion_name": "奧莉安娜",
+    "champion": "Viego",
+    "champion_name": "維爾戈",
+    "style": "",
+    "gap": -0.036,
+    "games": 13744
+   },
+   {
+    "augment": 2129,
+    "name": "劃地為王",
+    "rarity": "金",
+    "champion": "JarvanIV",
+    "champion_name": "嘉文四世",
+    "style": "",
+    "gap": -0.036,
+    "games": 73885
+   },
+   {
+    "augment": 1225,
+    "name": "雙刀流",
+    "rarity": "稜鏡",
+    "champion": "Ezreal",
+    "champion_name": "伊澤瑞爾",
+    "style": "",
+    "gap": -0.036,
+    "games": 14083
+   },
+   {
+    "augment": 1206,
+    "name": "轉換惡作劇",
+    "rarity": "銀",
+    "champion": "XinZhao",
+    "champion_name": "趙信",
+    "style": "",
+    "gap": -0.036,
+    "games": 12432
+   },
+   {
+    "augment": 3094,
+    "name": "巫妖思維",
+    "rarity": "銀",
+    "champion": "Aurora",
+    "champion_name": "歐羅拉",
+    "style": "",
+    "gap": -0.035,
+    "games": 6169
+   },
+   {
+    "augment": 3094,
+    "name": "巫妖思維",
+    "rarity": "銀",
+    "champion": "Ziggs",
+    "champion_name": "希格斯",
     "style": "",
     "gap": -0.034,
-    "games": 4801
+    "games": 10146
+   },
+   {
+    "augment": 1063,
+    "name": "俠盜恆毅",
+    "rarity": "金",
+    "champion": "Samira",
+    "champion_name": "煞蜜拉",
+    "style": "",
+    "gap": -0.034,
+    "games": 6899
+   },
+   {
+    "augment": 3094,
+    "name": "巫妖思維",
+    "rarity": "銀",
+    "champion": "Hwei",
+    "champion_name": "赫威",
+    "style": "",
+    "gap": -0.034,
+    "games": 6620
+   },
+   {
+    "augment": 1004,
+    "name": "基本功夫",
+    "rarity": "稜鏡",
+    "champion": "Malzahar",
+    "champion_name": "馬爾札哈",
+    "style": "",
+    "gap": -0.034,
+    "games": 5467
    },
    {
     "augment": 3094,
@@ -1271,18 +1721,38 @@
     "champion": "Syndra",
     "champion_name": "星朵拉",
     "style": "",
-    "gap": -0.033,
-    "games": 3988
+    "gap": -0.034,
+    "games": 7996
    },
    {
-    "augment": 1225,
-    "name": "雙刀流",
-    "rarity": "稜鏡",
-    "champion": "Corki",
-    "champion_name": "庫奇",
+    "augment": 1056,
+    "name": "因心成體",
+    "rarity": "銀",
+    "champion": "Poppy",
+    "champion_name": "波比",
     "style": "",
     "gap": -0.033,
-    "games": 15873
+    "games": 6923
+   },
+   {
+    "augment": 2132,
+    "name": "術士果汁盒",
+    "rarity": "金",
+    "champion": "Swain",
+    "champion_name": "斯溫",
+    "style": "",
+    "gap": -0.033,
+    "games": 85643
+   },
+   {
+    "augment": 3131,
+    "name": "屹立不退",
+    "rarity": "金",
+    "champion": "Shaco",
+    "champion_name": "薩科",
+    "style": "物攻刺客",
+    "gap": -0.033,
+    "games": 24392
    },
    {
     "augment": 1015,
@@ -1292,47 +1762,7 @@
     "champion_name": "納瑟斯",
     "style": "",
     "gap": -0.033,
-    "games": 3833
-   },
-   {
-    "augment": 1225,
-    "name": "雙刀流",
-    "rarity": "稜鏡",
-    "champion": "Yasuo",
-    "champion_name": "犽宿",
-    "style": "",
-    "gap": -0.033,
-    "games": 34946
-   },
-   {
-    "augment": 2129,
-    "name": "劃地為王",
-    "rarity": "金",
-    "champion": "JarvanIV",
-    "champion_name": "嘉文四世",
-    "style": "",
-    "gap": -0.033,
-    "games": 37419
-   },
-   {
-    "augment": 1225,
-    "name": "雙刀流",
-    "rarity": "稜鏡",
-    "champion": "Yone",
-    "champion_name": "犽凝",
-    "style": "",
-    "gap": -0.033,
-    "games": 36858
-   },
-   {
-    "augment": 1030,
-    "name": "靈光一閃",
-    "rarity": "稜鏡",
-    "champion": "Ryze",
-    "champion_name": "雷茲",
-    "style": "",
-    "gap": -0.032,
-    "games": 31453
+    "games": 7755
    },
    {
     "augment": 1004,
@@ -1342,7 +1772,17 @@
     "champion_name": "庫奇",
     "style": "",
     "gap": -0.032,
-    "games": 8374
+    "games": 16658
+   },
+   {
+    "augment": 1030,
+    "name": "靈光一閃",
+    "rarity": "稜鏡",
+    "champion": "Ryze",
+    "champion_name": "雷茲",
+    "style": "",
+    "gap": -0.032,
+    "games": 63368
    },
    {
     "augment": 3086,
@@ -1352,67 +1792,67 @@
     "champion_name": "犽宿",
     "style": "",
     "gap": -0.031,
-    "games": 14452
+    "games": 28870
    },
    {
-    "augment": 3131,
-    "name": "屹立不退",
-    "rarity": "金",
-    "champion": "Shaco",
-    "champion_name": "薩科",
-    "style": "物攻刺客",
+    "augment": 1225,
+    "name": "雙刀流",
+    "rarity": "稜鏡",
+    "champion": "Yone",
+    "champion_name": "犽凝",
+    "style": "",
     "gap": -0.031,
-    "games": 12329
+    "games": 74151
+   },
+   {
+    "augment": 1141,
+    "name": "全部都給你",
+    "rarity": "金",
+    "champion": "Taric",
+    "champion_name": "塔里克",
+    "style": "",
+    "gap": -0.031,
+    "games": 6943
    },
    {
     "augment": 1015,
     "name": "死亡循環",
     "rarity": "稜鏡",
-    "champion": "Volibear",
-    "champion_name": "弗力貝爾",
+    "champion": "Fiora",
+    "champion_name": "菲歐拉",
     "style": "",
     "gap": -0.031,
-    "games": 6506
-   },
-   {
-    "augment": 3094,
-    "name": "巫妖思維",
-    "rarity": "銀",
-    "champion": "Ziggs",
-    "champion_name": "希格斯",
-    "style": "",
-    "gap": -0.03,
-    "games": 5058
+    "games": 5074
    },
    {
     "augment": 1056,
     "name": "因心成體",
     "rarity": "銀",
-    "champion": "Ornn",
-    "champion_name": "鄂爾",
+    "champion": "Leona",
+    "champion_name": "雷歐娜",
     "style": "",
     "gap": -0.03,
-    "games": 4420
+    "games": 7777
    },
    {
-    "augment": 3048,
-    "name": "彈跳蜜蜂",
+    "augment": 1225,
+    "name": "雙刀流",
     "rarity": "稜鏡",
-    "champion": "Pantheon",
-    "champion_name": "潘森",
+    "champion": "Corki",
+    "champion_name": "庫奇",
     "style": "",
-    "gap": -0.029,
-    "games": 4363
+    "gap": -0.03,
+    "games": 31511
    },
    {
     "augment": 3094,
     "name": "巫妖思維",
     "rarity": "銀",
-    "champion": "Velkoz",
-    "champion_name": "威寇茲",
+    "champion": "Zoe",
+    "champion_name": "柔依",
     "style": "",
-    "gap": -0.029,
-    "games": 3618
+    "gap": -0.03,
+    "games": 3249
    },
    {
     "augment": 1225,
@@ -1421,8 +1861,28 @@
     "champion": "Graves",
     "champion_name": "葛雷夫",
     "style": "",
-    "gap": -0.029,
-    "games": 9651
+    "gap": -0.03,
+    "games": 19426
+   },
+   {
+    "augment": 1388,
+    "name": "無限循環",
+    "rarity": "稜鏡",
+    "champion": "Ambessa",
+    "champion_name": "安比薩",
+    "style": "",
+    "gap": -0.03,
+    "games": 21208
+   },
+   {
+    "augment": 3094,
+    "name": "巫妖思維",
+    "rarity": "銀",
+    "champion": "Nidalee",
+    "champion_name": "奈德麗",
+    "style": "",
+    "gap": -0.03,
+    "games": 17781
    },
    {
     "augment": 1080,
@@ -1432,17 +1892,37 @@
     "champion_name": "凱莎",
     "style": "物攻射手",
     "gap": -0.029,
-    "games": 3949
+    "games": 7990
+   },
+   {
+    "augment": 1045,
+    "name": "煉獄使者",
+    "rarity": "稜鏡",
+    "champion": "Orianna",
+    "champion_name": "奧莉安娜",
+    "style": "",
+    "gap": -0.029,
+    "games": 9758
+   },
+   {
+    "augment": 3094,
+    "name": "巫妖思維",
+    "rarity": "銀",
+    "champion": "Morgana",
+    "champion_name": "魔甘娜",
+    "style": "",
+    "gap": -0.029,
+    "games": 17305
    },
    {
     "augment": 1056,
     "name": "因心成體",
     "rarity": "銀",
-    "champion": "Trundle",
-    "champion_name": "特朗德",
+    "champion": "Ornn",
+    "champion_name": "鄂爾",
     "style": "",
     "gap": -0.029,
-    "games": 4371
+    "games": 8998
    },
    {
     "augment": 1324,
@@ -1451,8 +1931,38 @@
     "champion": "Yuumi",
     "champion_name": "悠咪",
     "style": "",
+    "gap": -0.029,
+    "games": 33759
+   },
+   {
+    "augment": 1225,
+    "name": "雙刀流",
+    "rarity": "稜鏡",
+    "champion": "Samira",
+    "champion_name": "煞蜜拉",
+    "style": "",
     "gap": -0.028,
-    "games": 16337
+    "games": 4126
+   },
+   {
+    "augment": 1056,
+    "name": "因心成體",
+    "rarity": "銀",
+    "champion": "Rell",
+    "champion_name": "銳兒",
+    "style": "",
+    "gap": -0.028,
+    "games": 5354
+   },
+   {
+    "augment": 1056,
+    "name": "因心成體",
+    "rarity": "銀",
+    "champion": "Trundle",
+    "champion_name": "特朗德",
+    "style": "",
+    "gap": -0.027,
+    "games": 9058
    },
    {
     "augment": 1225,
@@ -1461,28 +1971,158 @@
     "champion": "Bard",
     "champion_name": "巴德",
     "style": "攻速特效",
-    "gap": -0.028,
-    "games": 4880
+    "gap": -0.027,
+    "games": 10016
    },
    {
-    "augment": 1388,
-    "name": "無限循環",
+    "augment": 3048,
+    "name": "彈跳蜜蜂",
     "rarity": "稜鏡",
-    "champion": "Ambessa",
-    "champion_name": "安比薩",
+    "champion": "Pantheon",
+    "champion_name": "潘森",
     "style": "",
     "gap": -0.027,
-    "games": 10270
+    "games": 9130
+   },
+   {
+    "augment": 2133,
+    "name": "慈悲之擊",
+    "rarity": "金",
+    "champion": "Soraka",
+    "champion_name": "索拉卡",
+    "style": "",
+    "gap": -0.026,
+    "games": 15181
+   },
+   {
+    "augment": 1056,
+    "name": "因心成體",
+    "rarity": "銀",
+    "champion": "Ekko",
+    "champion_name": "艾克",
+    "style": "",
+    "gap": -0.026,
+    "games": 3014
+   },
+   {
+    "augment": 3131,
+    "name": "屹立不退",
+    "rarity": "金",
+    "champion": "Kaisa",
+    "champion_name": "凱莎",
+    "style": "物攻射手",
+    "gap": -0.026,
+    "games": 31316
    },
    {
     "augment": 1063,
     "name": "俠盜恆毅",
     "rarity": "金",
-    "champion": "Samira",
-    "champion_name": "煞蜜拉",
+    "champion": "Khazix",
+    "champion_name": "卡力斯",
+    "style": "",
+    "gap": -0.025,
+    "games": 3868
+   },
+   {
+    "augment": 1225,
+    "name": "雙刀流",
+    "rarity": "稜鏡",
+    "champion": "MissFortune",
+    "champion_name": "好運姐",
+    "style": "物攻射手",
+    "gap": -0.025,
+    "games": 19033
+   },
+   {
+    "augment": 1134,
+    "name": "拔劍吧",
+    "rarity": "稜鏡",
+    "champion": "KogMaw",
+    "champion_name": "寇格魔",
+    "style": "物攻射手",
+    "gap": -0.025,
+    "games": 5225
+   },
+   {
+    "augment": 1058,
+    "name": "祕術拳擊",
+    "rarity": "稜鏡",
+    "champion": "Udyr",
+    "champion_name": "烏迪爾",
+    "style": "物攻 Q",
+    "gap": -0.025,
+    "games": 5916
+   },
+   {
+    "augment": 1056,
+    "name": "因心成體",
+    "rarity": "銀",
+    "champion": "Teemo",
+    "champion_name": "提摩",
     "style": "",
     "gap": -0.024,
-    "games": 3423
+    "games": 3680
+   },
+   {
+    "augment": 1080,
+    "name": "毫髮無傷",
+    "rarity": "銀",
+    "champion": "Senna",
+    "champion_name": "姍娜",
+    "style": "",
+    "gap": -0.023,
+    "games": 30578
+   },
+   {
+    "augment": 1324,
+    "name": "蛋白飲",
+    "rarity": "稜鏡",
+    "champion": "Seraphine",
+    "champion_name": "瑟菈紛",
+    "style": "",
+    "gap": -0.023,
+    "games": 15060
+   },
+   {
+    "augment": 1041,
+    "name": "巨人",
+    "rarity": "稜鏡",
+    "champion": "Singed",
+    "champion_name": "辛吉德",
+    "style": "",
+    "gap": -0.023,
+    "games": 35378
+   },
+   {
+    "augment": 1015,
+    "name": "死亡循環",
+    "rarity": "稜鏡",
+    "champion": "Volibear",
+    "champion_name": "弗力貝爾",
+    "style": "",
+    "gap": -0.022,
+    "games": 12891
+   },
+   {
+    "augment": 1056,
+    "name": "因心成體",
+    "rarity": "銀",
+    "champion": "Xerath",
+    "champion_name": "齊勒斯",
+    "style": "",
+    "gap": -0.022,
+    "games": 10011
+   },
+   {
+    "augment": 1056,
+    "name": "因心成體",
+    "rarity": "銀",
+    "champion": "Karma",
+    "champion_name": "卡瑪",
+    "style": "",
+    "gap": -0.022,
+    "games": 6438
    },
    {
     "augment": 1056,
@@ -1492,27 +2132,7 @@
     "champion_name": "斯溫",
     "style": "",
     "gap": -0.022,
-    "games": 14849
-   },
-   {
-    "augment": 2133,
-    "name": "慈悲之擊",
-    "rarity": "金",
-    "champion": "Soraka",
-    "champion_name": "索拉卡",
-    "style": "",
-    "gap": -0.022,
-    "games": 7359
-   },
-   {
-    "augment": 1056,
-    "name": "因心成體",
-    "rarity": "銀",
-    "champion": "Gragas",
-    "champion_name": "古拉格斯",
-    "style": "",
-    "gap": -0.021,
-    "games": 3983
+    "games": 29628
    },
    {
     "augment": 2133,
@@ -1521,28 +2141,28 @@
     "champion": "Janna",
     "champion_name": "珍娜",
     "style": "",
-    "gap": -0.021,
-    "games": 7035
+    "gap": -0.022,
+    "games": 14645
+   },
+   {
+    "augment": 3116,
+    "name": "全面擊潰",
+    "rarity": "金",
+    "champion": "Gangplank",
+    "champion_name": "剛普朗克",
+    "style": "",
+    "gap": -0.022,
+    "games": 6791
    },
    {
     "augment": 1056,
     "name": "因心成體",
     "rarity": "銀",
-    "champion": "Xerath",
-    "champion_name": "齊勒斯",
+    "champion": "Nasus",
+    "champion_name": "納瑟斯",
     "style": "",
     "gap": -0.021,
-    "games": 4945
-   },
-   {
-    "augment": 1080,
-    "name": "毫髮無傷",
-    "rarity": "銀",
-    "champion": "Senna",
-    "champion_name": "姍娜",
-    "style": "",
-    "gap": -0.021,
-    "games": 15426
+    "games": 5802
    },
    {
     "augment": 3048,
@@ -1552,77 +2172,17 @@
     "champion_name": "杰西",
     "style": "",
     "gap": -0.021,
-    "games": 11736
+    "games": 23916
    },
    {
-    "augment": 1080,
-    "name": "毫髮無傷",
-    "rarity": "銀",
-    "champion": "MissFortune",
-    "champion_name": "好運姐",
-    "style": "物攻射手",
-    "gap": -0.021,
-    "games": 12140
-   },
-   {
-    "augment": 1056,
-    "name": "因心成體",
-    "rarity": "銀",
-    "champion": "Poppy",
-    "champion_name": "波比",
-    "style": "",
-    "gap": -0.021,
-    "games": 3284
-   },
-   {
-    "augment": 3131,
-    "name": "屹立不退",
+    "augment": 1063,
+    "name": "俠盜恆毅",
     "rarity": "金",
-    "champion": "Kaisa",
-    "champion_name": "凱莎",
-    "style": "物攻射手",
-    "gap": -0.02,
-    "games": 15590
-   },
-   {
-    "augment": 1324,
-    "name": "蛋白飲",
-    "rarity": "稜鏡",
-    "champion": "Seraphine",
-    "champion_name": "瑟菈紛",
+    "champion": "Fizz",
+    "champion_name": "飛斯",
     "style": "",
-    "gap": -0.02,
-    "games": 7490
-   },
-   {
-    "augment": 1204,
-    "name": "堆層暴龍",
-    "rarity": "銀",
-    "champion": "Belveth",
-    "champion_name": "貝爾薇斯",
-    "style": "",
-    "gap": -0.02,
-    "games": 13692
-   },
-   {
-    "augment": 1324,
-    "name": "蛋白飲",
-    "rarity": "稜鏡",
-    "champion": "Nami",
-    "champion_name": "娜米",
-    "style": "",
-    "gap": -0.019,
-    "games": 9102
-   },
-   {
-    "augment": 1134,
-    "name": "拔劍吧",
-    "rarity": "稜鏡",
-    "champion": "Kaisa",
-    "champion_name": "凱莎",
-    "style": "物攻射手",
-    "gap": -0.017,
-    "games": 13661
+    "gap": -0.021,
+    "games": 13838
    },
    {
     "augment": 1037,
@@ -1631,8 +2191,108 @@
     "champion": "Seraphine",
     "champion_name": "瑟菈紛",
     "style": "",
-    "gap": -0.017,
-    "games": 10045
+    "gap": -0.02,
+    "games": 20068
+   },
+   {
+    "augment": 1056,
+    "name": "因心成體",
+    "rarity": "銀",
+    "champion": "Braum",
+    "champion_name": "布郎姆",
+    "style": "",
+    "gap": -0.02,
+    "games": 4456
+   },
+   {
+    "augment": 3116,
+    "name": "全面擊潰",
+    "rarity": "金",
+    "champion": "Pyke",
+    "champion_name": "派克",
+    "style": "",
+    "gap": -0.02,
+    "games": 4719
+   },
+   {
+    "augment": 3048,
+    "name": "彈跳蜜蜂",
+    "rarity": "稜鏡",
+    "champion": "DrMundo",
+    "champion_name": "蒙多醫生",
+    "style": "",
+    "gap": -0.02,
+    "games": 5310
+   },
+   {
+    "augment": 3116,
+    "name": "全面擊潰",
+    "rarity": "金",
+    "champion": "Shaco",
+    "champion_name": "薩科",
+    "style": "物攻刺客",
+    "gap": -0.02,
+    "games": 18623
+   },
+   {
+    "augment": 3116,
+    "name": "全面擊潰",
+    "rarity": "金",
+    "champion": "Shaco",
+    "champion_name": "薩科",
+    "style": "法術 W、R",
+    "gap": -0.02,
+    "games": 18623
+   },
+   {
+    "augment": 1063,
+    "name": "俠盜恆毅",
+    "rarity": "金",
+    "champion": "Ekko",
+    "champion_name": "艾克",
+    "style": "",
+    "gap": -0.019,
+    "games": 4530
+   },
+   {
+    "augment": 1134,
+    "name": "拔劍吧",
+    "rarity": "稜鏡",
+    "champion": "Kaisa",
+    "champion_name": "凱莎",
+    "style": "物攻射手",
+    "gap": -0.019,
+    "games": 27509
+   },
+   {
+    "augment": 1073,
+    "name": "飛影跑法",
+    "rarity": "銀",
+    "champion": "Poppy",
+    "champion_name": "波比",
+    "style": "",
+    "gap": -0.019,
+    "games": 4041
+   },
+   {
+    "augment": 1353,
+    "name": "坦克引擎",
+    "rarity": "金",
+    "champion": "Olaf",
+    "champion_name": "歐拉夫",
+    "style": "",
+    "gap": -0.019,
+    "games": 5414
+   },
+   {
+    "augment": 1204,
+    "name": "堆層暴龍",
+    "rarity": "銀",
+    "champion": "Belveth",
+    "champion_name": "貝爾薇斯",
+    "style": "",
+    "gap": -0.018,
+    "games": 27422
    },
    {
     "augment": 3149,
@@ -1641,58 +2301,28 @@
     "champion": "Yuumi",
     "champion_name": "悠咪",
     "style": "",
-    "gap": -0.017,
-    "games": 18583
+    "gap": -0.018,
+    "games": 38103
    },
    {
-    "augment": 3048,
-    "name": "彈跳蜜蜂",
-    "rarity": "稜鏡",
-    "champion": "XinZhao",
-    "champion_name": "趙信",
+    "augment": 1353,
+    "name": "坦克引擎",
+    "rarity": "金",
+    "champion": "Karma",
+    "champion_name": "卡瑪",
     "style": "",
     "gap": -0.016,
-    "games": 9887
+    "games": 4623
    },
    {
-    "augment": 3078,
-    "name": "轟鳴低音",
-    "rarity": "金",
-    "champion": "Shaco",
-    "champion_name": "薩科",
-    "style": "物攻刺客",
-    "gap": -0.013,
-    "games": 44717
-   },
-   {
-    "augment": 3078,
-    "name": "轟鳴低音",
-    "rarity": "金",
-    "champion": "Shaco",
-    "champion_name": "薩科",
-    "style": "法術 W、R",
-    "gap": -0.013,
-    "games": 44717
-   },
-   {
-    "augment": 1315,
-    "name": "又快又穩",
-    "rarity": "銀",
-    "champion": "Shen",
-    "champion_name": "慎",
+    "augment": 1324,
+    "name": "蛋白飲",
+    "rarity": "稜鏡",
+    "champion": "Nami",
+    "champion_name": "娜米",
     "style": "",
-    "gap": -0.012,
-    "games": 3016
-   },
-   {
-    "augment": 3078,
-    "name": "轟鳴低音",
-    "rarity": "金",
-    "champion": "Jayce",
-    "champion_name": "杰西",
-    "style": "",
-    "gap": -0.01,
-    "games": 30543
+    "gap": -0.015,
+    "games": 18717
    },
    {
     "augment": 1004,
@@ -1701,28 +2331,78 @@
     "champion": "Xerath",
     "champion_name": "齊勒斯",
     "style": "",
-    "gap": -0.01,
-    "games": 13810
-   },
-   {
-    "augment": 3078,
-    "name": "轟鳴低音",
-    "rarity": "金",
-    "champion": "Gnar",
-    "champion_name": "吶兒",
-    "style": "",
-    "gap": -0.01,
-    "games": 14097
+    "gap": -0.014,
+    "games": 28239
    },
    {
     "augment": 3048,
     "name": "彈跳蜜蜂",
     "rarity": "稜鏡",
-    "champion": "Garen",
-    "champion_name": "蓋倫",
+    "champion": "Renekton",
+    "champion_name": "雷尼克頓",
     "style": "",
-    "gap": -0.009,
-    "games": 3062
+    "gap": -0.013,
+    "games": 4605
+   },
+   {
+    "augment": 3048,
+    "name": "彈跳蜜蜂",
+    "rarity": "稜鏡",
+    "champion": "XinZhao",
+    "champion_name": "趙信",
+    "style": "",
+    "gap": -0.013,
+    "games": 20181
+   },
+   {
+    "augment": 1315,
+    "name": "又快又穩",
+    "rarity": "銀",
+    "champion": "Galio",
+    "champion_name": "加里歐",
+    "style": "",
+    "gap": -0.013,
+    "games": 4864
+   },
+   {
+    "augment": 3078,
+    "name": "轟鳴低音",
+    "rarity": "金",
+    "champion": "Shaco",
+    "champion_name": "薩科",
+    "style": "物攻刺客",
+    "gap": -0.012,
+    "games": 89857
+   },
+   {
+    "augment": 3078,
+    "name": "轟鳴低音",
+    "rarity": "金",
+    "champion": "Shaco",
+    "champion_name": "薩科",
+    "style": "法術 W、R",
+    "gap": -0.012,
+    "games": 89857
+   },
+   {
+    "augment": 3048,
+    "name": "彈跳蜜蜂",
+    "rarity": "稜鏡",
+    "champion": "Udyr",
+    "champion_name": "烏迪爾",
+    "style": "物攻 Q",
+    "gap": -0.011,
+    "games": 4215
+   },
+   {
+    "augment": 3048,
+    "name": "彈跳蜜蜂",
+    "rarity": "稜鏡",
+    "champion": "Udyr",
+    "champion_name": "烏迪爾",
+    "style": "法術 R",
+    "gap": -0.011,
+    "games": 4215
    },
    {
     "augment": 3078,
@@ -1731,8 +2411,38 @@
     "champion": "Qiyana",
     "champion_name": "姬亞娜",
     "style": "",
+    "gap": -0.01,
+    "games": 22358
+   },
+   {
+    "augment": 3051,
+    "name": "藍色屏障",
+    "rarity": "銀",
+    "champion": "Heimerdinger",
+    "champion_name": "漢默丁格",
+    "style": "",
+    "gap": -0.01,
+    "games": 3357
+   },
+   {
+    "augment": 3049,
+    "name": "裝甲衝擊",
+    "rarity": "金",
+    "champion": "Sett",
+    "champion_name": "賽特",
+    "style": "",
+    "gap": -0.009,
+    "games": 53020
+   },
+   {
+    "augment": 3078,
+    "name": "轟鳴低音",
+    "rarity": "金",
+    "champion": "Jayce",
+    "champion_name": "杰西",
+    "style": "",
     "gap": -0.008,
-    "games": 11043
+    "games": 63158
    },
    {
     "augment": 3048,
@@ -1742,17 +2452,27 @@
     "champion_name": "嘉文四世",
     "style": "",
     "gap": -0.008,
-    "games": 5647
+    "games": 11272
    },
    {
-    "augment": 3049,
-    "name": "裝甲衝擊",
+    "augment": 3078,
+    "name": "轟鳴低音",
     "rarity": "金",
-    "champion": "Sett",
-    "champion_name": "賽特",
+    "champion": "Zac",
+    "champion_name": "札克",
+    "style": "",
+    "gap": -0.008,
+    "games": 3053
+   },
+   {
+    "augment": 3078,
+    "name": "轟鳴低音",
+    "rarity": "金",
+    "champion": "Gnar",
+    "champion_name": "吶兒",
     "style": "",
     "gap": -0.007,
-    "games": 26955
+    "games": 27382
    },
    {
     "augment": 1204,
@@ -1762,17 +2482,7 @@
     "champion_name": "賽恩",
     "style": "",
     "gap": -0.007,
-    "games": 5335
-   },
-   {
-    "augment": 3051,
-    "name": "藍色屏障",
-    "rarity": "銀",
-    "champion": "Lux",
-    "champion_name": "拉克絲",
-    "style": "",
-    "gap": -0.005,
-    "games": 3648
+    "games": 10764
    },
    {
     "augment": 3048,
@@ -1781,18 +2491,28 @@
     "champion": "Volibear",
     "champion_name": "弗力貝爾",
     "style": "",
-    "gap": -0.005,
-    "games": 6226
+    "gap": -0.006,
+    "games": 12410
    },
    {
-    "augment": 3051,
-    "name": "藍色屏障",
-    "rarity": "銀",
-    "champion": "Swain",
-    "champion_name": "斯溫",
+    "augment": 1004,
+    "name": "基本功夫",
+    "rarity": "稜鏡",
+    "champion": "Leblanc",
+    "champion_name": "勒布朗",
     "style": "",
     "gap": -0.005,
-    "games": 6425
+    "games": 4270
+   },
+   {
+    "augment": 3078,
+    "name": "轟鳴低音",
+    "rarity": "金",
+    "champion": "Alistar",
+    "champion_name": "亞歷斯塔",
+    "style": "",
+    "gap": -0.005,
+    "games": 11428
    },
    {
     "augment": 3051,
@@ -1802,47 +2522,17 @@
     "champion_name": "齊勒斯",
     "style": "",
     "gap": -0.004,
-    "games": 4858
+    "games": 9934
    },
    {
     "augment": 3051,
     "name": "藍色屏障",
     "rarity": "銀",
-    "champion": "MissFortune",
-    "champion_name": "好運姐",
-    "style": "法術 E",
-    "gap": -0.003,
-    "games": 5183
-   },
-   {
-    "augment": 3078,
-    "name": "轟鳴低音",
-    "rarity": "金",
-    "champion": "Alistar",
-    "champion_name": "亞歷斯塔",
+    "champion": "Zyra",
+    "champion_name": "枷蘿",
     "style": "",
-    "gap": -0.002,
-    "games": 5582
-   },
-   {
-    "augment": 3048,
-    "name": "彈跳蜜蜂",
-    "rarity": "稜鏡",
-    "champion": "Shaco",
-    "champion_name": "薩科",
-    "style": "物攻刺客",
-    "gap": -0.0,
-    "games": 5536
-   },
-   {
-    "augment": 3048,
-    "name": "彈跳蜜蜂",
-    "rarity": "稜鏡",
-    "champion": "Shaco",
-    "champion_name": "薩科",
-    "style": "法術 W、R",
-    "gap": -0.0,
-    "games": 5536
+    "gap": -0.004,
+    "games": 5203
    },
    {
     "augment": 1134,
@@ -1851,38 +2541,68 @@
     "champion": "Senna",
     "champion_name": "姍娜",
     "style": "",
-    "gap": 0.0,
-    "games": 8361
+    "gap": -0.004,
+    "games": 16417
    },
    {
-    "augment": 1005,
-    "name": "嗚咿嗚咿",
-    "rarity": "金",
-    "champion": "Yuumi",
-    "champion_name": "悠咪",
+    "augment": 3048,
+    "name": "彈跳蜜蜂",
+    "rarity": "稜鏡",
+    "champion": "Shaco",
+    "champion_name": "薩科",
+    "style": "物攻刺客",
+    "gap": -0.003,
+    "games": 11099
+   },
+   {
+    "augment": 3048,
+    "name": "彈跳蜜蜂",
+    "rarity": "稜鏡",
+    "champion": "Shaco",
+    "champion_name": "薩科",
+    "style": "法術 W、R",
+    "gap": -0.003,
+    "games": 11099
+   },
+   {
+    "augment": 3048,
+    "name": "彈跳蜜蜂",
+    "rarity": "稜鏡",
+    "champion": "Illaoi",
+    "champion_name": "伊羅旖",
     "style": "",
-    "gap": 0.001,
-    "games": 17369
+    "gap": -0.002,
+    "games": 5260
    },
    {
     "augment": 3051,
     "name": "藍色屏障",
     "rarity": "銀",
-    "champion": "Ziggs",
-    "champion_name": "希格斯",
-    "style": "",
-    "gap": 0.001,
-    "games": 5222
+    "champion": "MissFortune",
+    "champion_name": "好運姐",
+    "style": "法術 E",
+    "gap": -0.002,
+    "games": 10569
    },
    {
-    "augment": 1134,
-    "name": "拔劍吧",
-    "rarity": "稜鏡",
-    "champion": "Kalista",
-    "champion_name": "克黎思妲",
+    "augment": 3051,
+    "name": "藍色屏障",
+    "rarity": "銀",
+    "champion": "Swain",
+    "champion_name": "斯溫",
     "style": "",
-    "gap": 0.001,
-    "games": 3542
+    "gap": -0.001,
+    "games": 12826
+   },
+   {
+    "augment": 3051,
+    "name": "藍色屏障",
+    "rarity": "銀",
+    "champion": "Zoe",
+    "champion_name": "柔依",
+    "style": "",
+    "gap": -0.001,
+    "games": 3882
    },
    {
     "augment": 3048,
@@ -1891,8 +2611,68 @@
     "champion": "MasterYi",
     "champion_name": "易大師",
     "style": "",
+    "gap": -0.001,
+    "games": 14076
+   },
+   {
+    "augment": 1134,
+    "name": "拔劍吧",
+    "rarity": "稜鏡",
+    "champion": "Kalista",
+    "champion_name": "克黎思妲",
+    "style": "",
+    "gap": -0.0,
+    "games": 7006
+   },
+   {
+    "augment": 1005,
+    "name": "嗚咿嗚咿",
+    "rarity": "金",
+    "champion": "Yuumi",
+    "champion_name": "悠咪",
+    "style": "",
+    "gap": 0.0,
+    "games": 35581
+   },
+   {
+    "augment": 3048,
+    "name": "彈跳蜜蜂",
+    "rarity": "稜鏡",
+    "champion": "Garen",
+    "champion_name": "蓋倫",
+    "style": "",
+    "gap": 0.001,
+    "games": 6208
+   },
+   {
+    "augment": 3048,
+    "name": "彈跳蜜蜂",
+    "rarity": "稜鏡",
+    "champion": "Jax",
+    "champion_name": "賈克斯",
+    "style": "",
     "gap": 0.002,
-    "games": 6903
+    "games": 11926
+   },
+   {
+    "augment": 3048,
+    "name": "彈跳蜜蜂",
+    "rarity": "稜鏡",
+    "champion": "Aatrox",
+    "champion_name": "厄薩斯",
+    "style": "",
+    "gap": 0.002,
+    "games": 4941
+   },
+   {
+    "augment": 3048,
+    "name": "彈跳蜜蜂",
+    "rarity": "稜鏡",
+    "champion": "Riven",
+    "champion_name": "雷玟",
+    "style": "",
+    "gap": 0.004,
+    "games": 5849
    },
    {
     "augment": 1134,
@@ -1901,28 +2681,18 @@
     "champion": "Akshan",
     "champion_name": "埃可尚",
     "style": "",
-    "gap": 0.005,
-    "games": 11310
+    "gap": 0.004,
+    "games": 22733
    },
    {
-    "augment": 2104,
-    "name": "靈魂炸彈",
-    "rarity": "稜鏡",
-    "champion": "Nami",
-    "champion_name": "娜米",
+    "augment": 3163,
+    "name": "迷人蝶影",
+    "rarity": "金",
+    "champion": "Alistar",
+    "champion_name": "亞歷斯塔",
     "style": "",
-    "gap": 0.008,
-    "games": 13635
-   },
-   {
-    "augment": 1134,
-    "name": "拔劍吧",
-    "rarity": "稜鏡",
-    "champion": "Zeri",
-    "champion_name": "婕莉",
-    "style": "",
-    "gap": 0.012,
-    "games": 4265
+    "gap": 0.007,
+    "games": 4036
    },
    {
     "augment": 1134,
@@ -1931,8 +2701,8 @@
     "champion": "Kindred",
     "champion_name": "鏡爪",
     "style": "",
-    "gap": 0.016,
-    "games": 8317
+    "gap": 0.008,
+    "games": 16406
    },
    {
     "augment": 1134,
@@ -1941,28 +2711,18 @@
     "champion": "Sivir",
     "champion_name": "希維爾",
     "style": "",
-    "gap": 0.017,
-    "games": 12593
+    "gap": 0.014,
+    "games": 24832
    },
    {
-    "augment": 3163,
-    "name": "迷人蝶影",
-    "rarity": "金",
-    "champion": "Bard",
-    "champion_name": "巴德",
-    "style": "攻速特效",
+    "augment": 1134,
+    "name": "拔劍吧",
+    "rarity": "稜鏡",
+    "champion": "Zeri",
+    "champion_name": "婕莉",
+    "style": "",
     "gap": 0.017,
-    "games": 3500
-   },
-   {
-    "augment": 3163,
-    "name": "迷人蝶影",
-    "rarity": "金",
-    "champion": "Bard",
-    "champion_name": "巴德",
-    "style": "法師",
-    "gap": 0.017,
-    "games": 3500
+    "games": 8497
    },
    {
     "augment": 1134,
@@ -1971,8 +2731,8 @@
     "champion": "Smolder",
     "champion_name": "史矛德",
     "style": "",
-    "gap": 0.018,
-    "games": 13087
+    "gap": 0.017,
+    "games": 26529
    },
    {
     "augment": 1134,
@@ -1981,8 +2741,8 @@
     "champion": "Jinx",
     "champion_name": "吉茵珂絲",
     "style": "",
-    "gap": 0.019,
-    "games": 16003
+    "gap": 0.018,
+    "games": 32594
    },
    {
     "augment": 1134,
@@ -1991,18 +2751,8 @@
     "champion": "Vayne",
     "champion_name": "汎",
     "style": "",
-    "gap": 0.022,
-    "games": 22256
-   },
-   {
-    "augment": 1134,
-    "name": "拔劍吧",
-    "rarity": "稜鏡",
-    "champion": "MissFortune",
-    "champion_name": "好運姐",
-    "style": "物攻射手",
-    "gap": 0.029,
-    "games": 14860
+    "gap": 0.025,
+    "games": 45092
    },
    {
     "augment": 1134,
@@ -2011,8 +2761,18 @@
     "champion": "Jhin",
     "champion_name": "燼",
     "style": "",
-    "gap": 0.031,
-    "games": 41146
+    "gap": 0.033,
+    "games": 83770
+   },
+   {
+    "augment": 1134,
+    "name": "拔劍吧",
+    "rarity": "稜鏡",
+    "champion": "MissFortune",
+    "champion_name": "好運姐",
+    "style": "物攻射手",
+    "gap": 0.035,
+    "games": 30419
    },
    {
     "augment": 1134,
@@ -2021,28 +2781,8 @@
     "champion": "Quinn",
     "champion_name": "葵恩",
     "style": "",
-    "gap": 0.034,
-    "games": 6410
-   },
-   {
-    "augment": 1134,
-    "name": "拔劍吧",
-    "rarity": "稜鏡",
-    "champion": "Ashe",
-    "champion_name": "艾希",
-    "style": "物攻射手",
-    "gap": 0.04,
-    "games": 10968
-   },
-   {
-    "augment": 1095,
-    "name": "風語者的祝福",
-    "rarity": "稜鏡",
-    "champion": "Taric",
-    "champion_name": "塔里克",
-    "style": "",
-    "gap": 0.041,
-    "games": 3154
+    "gap": 0.036,
+    "games": 13391
    }
   ]
  },
@@ -2052,46 +2792,67 @@
    {
     "champion_name": "克黎思妲",
     "item": "千變萬化之賈克修",
-    "pick": 0.259,
-    "gap": 0.026,
-    "games": 29821
+    "pick": 0.26,
+    "gap": 0.025,
+    "games": 59686
    }
   ],
   "strong": [
    {
-    "champion_name": "凱特琳",
-    "item": "死亡之舞",
-    "pick": 0.036,
-    "gap": 0.102,
-    "games": 20735
-   },
-   {
     "champion_name": "亞菲利歐",
     "item": "死亡之舞",
-    "pick": 0.051,
-    "gap": 0.097,
-    "games": 10453
+    "pick": 0.052,
+    "gap": 0.101,
+    "games": 21638
+   },
+   {
+    "champion_name": "凱特琳",
+    "item": "死亡之舞",
+    "pick": 0.037,
+    "gap": 0.101,
+    "games": 52924
    },
    {
     "champion_name": "崔絲塔娜",
     "item": "死亡之舞",
-    "pick": 0.031,
-    "gap": 0.085,
-    "games": 9492
+    "pick": 0.032,
+    "gap": 0.088,
+    "games": 19464
+   },
+   {
+    "champion_name": "剎雅",
+    "item": "無盡飢渴",
+    "pick": 0.034,
+    "gap": 0.076,
+    "games": 14266
+   },
+   {
+    "champion_name": "姍娜",
+    "item": "千變萬化之賈克修",
+    "pick": 0.035,
+    "gap": 0.052,
+    "games": 30078
    },
    {
     "champion_name": "汎",
     "item": "凱尼克欺瞞者",
     "pick": 0.033,
-    "gap": 0.041,
-    "games": 16803
+    "gap": 0.038,
+    "games": 33935
    },
    {
     "champion_name": "艾希",
     "item": "納什之牙",
     "pick": 0.047,
     "gap": 0.036,
-    "games": 34784
+    "games": 70618
+   },
+   {
+    "champion_name": "銳空",
+    "item": "愛歐尼亞之靴",
+    "pick": 0.093,
+    "gap": 0.031,
+    "games": 5513
    }
   ]
  }

@@ -1,5 +1,5 @@
 {
- "source": "resg.top 16.24 (2026-12-16)",
+ "source": "resg.top 16.24 (2026-12-22)",
  "patch": "16.24",
  "champions": {
   "Alistar": "T2",
@@ -125,7 +125,7 @@
   "Ekko": "T1",
   "Anivia": "T4",
   "Ashe": "T4",
-  "Maokai": "T3",
+  "Maokai": "T2",
   "Lillia": "T1",
   "Fiora": "T0",
   "Vi": "T3",
@@ -134,7 +134,7 @@
   "DrMundo": "T2",
   "Garen": "T4",
   "Vex": "T3",
-  "Zaahen": "T1",
+  "Zaahen": "T2",
   "Shaco": "T3",
   "Rumble": "T3",
   "Belveth": "T1",
@@ -145,7 +145,7 @@
   "Sion": "T3",
   "Sett": "T2",
   "Hecarim": "T3",
-  "Hwei": "T2",
+  "Hwei": "T1",
   "XinZhao": "T1",
   "Lucian": "T1",
   "Singed": "T2",
