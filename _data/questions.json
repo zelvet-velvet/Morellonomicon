@@ -2834,6 +2834,13 @@
     "games": 30078
    },
    {
+    "champion_name": "極靈",
+    "item": "凜冬將至",
+    "pick": 0.059,
+    "gap": 0.04,
+    "games": 25638
+   },
+   {
     "champion_name": "汎",
     "item": "凱尼克欺瞞者",
     "pick": 0.033,
