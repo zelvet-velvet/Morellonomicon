@@ -1,5 +1,5 @@
 {
- "source": "resg.top 16.24 (2026-12-22)",
+ "source": "resg.top 16.24 (2026-12-28)",
  "patch": "16.24",
  "champions": {
   "Alistar": "T2",
@@ -25,7 +25,7 @@
   "KSante": "T4",
   "Karthus": "T4",
   "Katarina": "T2",
-  "Karma": "T2",
+  "Karma": "T3",
   "Cassiopeia": "T4",
   "Kassadin": "T2",
   "Camille": "T3",
@@ -125,7 +125,7 @@
   "Ekko": "T1",
   "Anivia": "T4",
   "Ashe": "T4",
-  "Maokai": "T2",
+  "Maokai": "T3",
   "Lillia": "T1",
   "Fiora": "T0",
   "Vi": "T3",
@@ -145,7 +145,7 @@
   "Sion": "T3",
   "Sett": "T2",
   "Hecarim": "T3",
-  "Hwei": "T1",
+  "Hwei": "T2",
   "XinZhao": "T1",
   "Lucian": "T1",
   "Singed": "T2",
